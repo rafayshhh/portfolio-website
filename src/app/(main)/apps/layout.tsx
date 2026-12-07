@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Android Applications & Mobile Utilities | KreateKode",
+  title: "KreateKode Android Apps — Flutter & Dart Utilities",
   description:
     "Explore offline-first Flutter & Dart Android apps engineered by RafayShhh under KreateKode: Kreate Typography 2.1 and Calculator with 150 Math Tools.",
   path: "/apps",

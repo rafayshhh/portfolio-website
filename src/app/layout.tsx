@@ -47,6 +47,12 @@ export const metadata: Metadata = {
   authors: [{ name: "Muhammad Abdul Rafay (RafayShhh)", url: siteUrl }],
   creator: "RafayShhh",
   publisher: "RafayShhh",
+  category: "technology",
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
   robots: {
     index: true,
     follow: true,
@@ -57,9 +63,6 @@ export const metadata: Metadata = {
       "max-image-preview": "large",
       "max-snippet": -1,
     },
-  },
-  alternates: {
-    canonical: siteUrl,
   },
   openGraph: {
     type: "website",

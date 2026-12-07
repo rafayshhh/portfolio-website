@@ -1,4 +1,4 @@
-import { redirect } from "next/navigation";
+import { permanentRedirect } from "next/navigation";
 import { MINECRAFT_MODS } from "@/data/mods";
 
 interface Props {
@@ -13,5 +13,5 @@ export async function generateStaticParams() {
 
 export default async function LegacyModRedirectPage({ params }: Props) {
   const { id } = await params;
-  redirect(`/minecraft/mods/${id}`);
+  permanentRedirect(`/minecraft/mods/${id}`);
 }

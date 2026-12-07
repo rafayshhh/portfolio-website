@@ -103,6 +103,7 @@ export function ContactSection({ headingTag = "h2" }: ContactSectionProps) {
                 <button
                   type="button"
                   onClick={copyEmail}
+                  aria-live="polite"
                   className="px-2.5 py-1 rounded-lg bg-zinc-200/80 dark:bg-[#180712] hover:bg-zinc-300 dark:hover:bg-[#250b1c] text-zinc-800 dark:text-zinc-200 text-xs font-medium flex items-center gap-1 transition-colors shrink-0"
                 >
                   {copied ? (
@@ -199,6 +200,7 @@ export function ContactSection({ headingTag = "h2" }: ContactSectionProps) {
                         id="contact-name"
                         type="text"
                         required
+                        maxLength={100}
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                         placeholder="Alex"
@@ -214,6 +216,7 @@ export function ContactSection({ headingTag = "h2" }: ContactSectionProps) {
                         id="contact-email"
                         type="email"
                         required
+                        maxLength={254}
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         placeholder="you@domain.com"
@@ -229,6 +232,7 @@ export function ContactSection({ headingTag = "h2" }: ContactSectionProps) {
                     <input
                       id="contact-subject"
                       type="text"
+                      maxLength={150}
                       value={formData.subject}
                       onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                       placeholder="Minecraft Fabric Mod / Flutter App / Collaboration"
@@ -243,6 +247,8 @@ export function ContactSection({ headingTag = "h2" }: ContactSectionProps) {
                     <textarea
                       id="contact-message"
                       required
+                      minLength={5}
+                      maxLength={5000}
                       rows={5}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
@@ -252,8 +258,12 @@ export function ContactSection({ headingTag = "h2" }: ContactSectionProps) {
                   </div>
 
                   {status === "error" && (
-                    <div className="p-3 rounded-lg bg-red-100 dark:bg-red-950/60 border border-red-300 dark:border-red-500/40 text-red-800 dark:text-red-300 text-xs flex items-center gap-2">
-                      <AlertCircle className="w-4 h-4 shrink-0" />
+                    <div
+                      role="alert"
+                      aria-live="polite"
+                      className="p-3 rounded-lg bg-red-100 dark:bg-red-950/60 border border-red-300 dark:border-red-500/40 text-red-800 dark:text-red-300 text-xs flex items-center gap-2"
+                    >
+                      <AlertCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
                       <span>{errorMessage}</span>
                     </div>
                   )}

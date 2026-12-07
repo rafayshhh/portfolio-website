@@ -50,7 +50,7 @@ export function Footer() {
           </div>
 
           {/* Column 2: Explore */}
-          <div>
+          <nav aria-label="Footer navigation">
             <h2 className="text-xs font-bold text-red-700 dark:text-red-400 uppercase tracking-wider mb-4">
               Explore
             </h2>
@@ -81,12 +81,17 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/socials" className="hover:text-red-600 dark:hover:text-red-400 transition-colors">
+                  Socials &amp; Profiles
+                </Link>
+              </li>
+              <li>
                 <Link href="/contact" className="hover:text-red-600 dark:hover:text-red-400 transition-colors">
                   Contact
                 </Link>
               </li>
             </ul>
-          </div>
+          </nav>
 
           {/* Column 3: Connect */}
           <div>

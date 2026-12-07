@@ -2,7 +2,6 @@ import React from "react";
 import type { Metadata } from "next";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { Mail } from "lucide-react";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({

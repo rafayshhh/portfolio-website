@@ -5,7 +5,7 @@ import { ANDROID_APPS } from "@/data/apps";
 import { SOFTWARE_PROJECTS } from "@/data/projects";
 
 interface JsonLdProps {
-  type?: "person" | "mods" | "apps" | "projects" | "contact" | "profile";
+  type?: "person" | "mods" | "apps" | "projects" | "contact" | "profile" | "experience";
 }
 
 export function JsonLd({ type = "person" }: JsonLdProps) {
@@ -14,6 +14,22 @@ export function JsonLd({ type = "person" }: JsonLdProps) {
 
   const authorRef = {
     "@id": `${baseUrl}/#person`,
+  };
+
+  const orgRef = {
+    "@id": `${baseUrl}/#organization`,
+  };
+
+  const organizationSchema = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": `${baseUrl}/#organization`,
+    name: "KreateKode",
+    url: `${baseUrl}/apps`,
+    logo: `${baseUrl}/images/apps/kreatekode-logo.png`,
+    founder: authorRef,
+    description:
+      "Independent mobile & software studio founded by Muhammad Abdul Rafay (RafayShhh), building offline-first Flutter & Dart Android utilities.",
   };
 
   const personSchema = {
@@ -26,6 +42,7 @@ export function JsonLd({ type = "person" }: JsonLdProps) {
     image: `${baseUrl}/images/avatar.jpg`,
     description: PERSONAL_INFO.bio,
     jobTitle: "Minecraft Mod Developer, Flutter Mobile & Systems Engineer",
+    worksFor: orgRef,
     sameAs: sameAsLinks,
     knowsAbout: [
       "Minecraft Modding",
@@ -51,7 +68,9 @@ export function JsonLd({ type = "person" }: JsonLdProps) {
     name: "RafayShhh — Portfolio & Software Studio",
     alternateName: "RafayShhh",
     url: baseUrl,
+    inLanguage: "en-US",
     author: authorRef,
+    publisher: authorRef,
     description: PERSONAL_INFO.bio,
   };
 
@@ -158,6 +177,19 @@ export function JsonLd({ type = "person" }: JsonLdProps) {
     "@type": "ProfilePage",
     name: "RafayShhh Developer Profile & Socials",
     url: `${baseUrl}/socials`,
+    inLanguage: "en-US",
+    isPartOf: { "@id": `${baseUrl}/#website` },
+    mainEntity: authorRef,
+  };
+
+  const experienceSchema = {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    name: "Experience & Engineering Roles — RafayShhh",
+    url: `${baseUrl}/experience`,
+    description:
+      "Career milestones, KreateKode studio leadership, Sineix web & Flutter development, and Minecraft server infrastructure.",
+    inLanguage: "en-US",
     isPartOf: { "@id": `${baseUrl}/#website` },
     mainEntity: authorRef,
   };
@@ -165,7 +197,7 @@ export function JsonLd({ type = "person" }: JsonLdProps) {
   const schemaToRender: Record<string, unknown>[] = [];
 
   if (type === "person") {
-    schemaToRender.push(personSchema, websiteSchema);
+    schemaToRender.push(personSchema, organizationSchema, websiteSchema);
   } else if (type === "mods") {
     schemaToRender.push(modsCollectionSchema);
   } else if (type === "apps") {
@@ -176,6 +208,8 @@ export function JsonLd({ type = "person" }: JsonLdProps) {
     schemaToRender.push(contactSchema);
   } else if (type === "profile") {
     schemaToRender.push(profileSchema);
+  } else if (type === "experience") {
+    schemaToRender.push(experienceSchema);
   }
 
   return (

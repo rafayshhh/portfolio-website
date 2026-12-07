@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Minecraft Mods — 5 Open-Source Fabric & Forge Utilities",
+  title: "Minecraft Fabric & Forge Mods (5 Open-Source Releases)",
   description:
     "Explore and download client-side Minecraft mods engineered by RafayShhh: Shhh Brightness Toggle, Shhh Builder, Shhh Printer, Player Health Indicators & Mobs Health Indicators.",
   path: "/minecraft/mods",

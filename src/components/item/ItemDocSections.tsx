@@ -35,6 +35,7 @@ export interface RelatedNavItem {
 }
 
 export interface ItemDocSectionsProps {
+  overview?: string;
   features: string[];
   specifications: SpecificationItem[];
   documentation: DocumentationSection[];
@@ -150,6 +151,7 @@ function MarkdownContent({ content }: { content: string }) {
 }
 
 export function ItemDocSections({
+  overview,
   features,
   specifications,
   documentation,
@@ -188,18 +190,23 @@ export function ItemDocSections({
     <div className="space-y-12">
       {/* Top 2-Column: Features Checklist & Technical Specifications */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-        {/* Core Capabilities */}
+        {/* Overview & Core Capabilities */}
         <section className="p-6 sm:p-8 rounded-2xl bg-white dark:bg-[#070c14] border border-zinc-200 dark:border-zinc-800 space-y-4">
           <div className="flex items-center gap-2 pb-3 border-b border-zinc-100 dark:border-zinc-800/80">
-            <Layers className={`w-4 h-4 ${themeStyles.iconColor}`} />
+            <Layers className={`w-4 h-4 ${themeStyles.iconColor}`} aria-hidden="true" />
             <h2 className="text-lg font-bold text-zinc-900 dark:text-white tracking-tight">
-              Core Capabilities &amp; Features
+              Overview &amp; Highlights
             </h2>
           </div>
-          <ul className="space-y-3">
+          {overview && (
+            <p className="text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed pb-3 border-b border-zinc-100 dark:border-zinc-800/80">
+              {overview}
+            </p>
+          )}
+          <ul className="space-y-2.5">
             {features.map((feat, idx) => (
               <li key={idx} className="flex items-start gap-3 text-xs sm:text-sm text-zinc-700 dark:text-zinc-300 font-sans">
-                <Check className={`w-4 h-4 ${themeStyles.iconColor} shrink-0 mt-0.5`} />
+                <Check className={`w-4 h-4 ${themeStyles.iconColor} shrink-0 mt-0.5`} aria-hidden="true" />
                 <span>{feat}</span>
               </li>
             ))}
@@ -345,66 +352,81 @@ export function ItemDocSections({
         </div>
       )}
 
-      {/* Deep Documentation Section */}
+      {/* Collapsible Technical Documentation & Guides */}
       {documentation.length > 0 && (
-        <section aria-labelledby="docs-heading" className="space-y-8">
-          <div className="flex items-center gap-2 pb-2 border-b border-zinc-200 dark:border-zinc-800">
-            <BookOpen className={`w-5 h-5 ${themeStyles.iconColor}`} />
-            <h2 id="docs-heading" className="text-2xl font-bold text-zinc-900 dark:text-white tracking-tight">
-              Technical Documentation &amp; Guides
-            </h2>
+        <section aria-labelledby="docs-heading" className="space-y-4">
+          <div className="flex items-center justify-between gap-2 pb-2 border-b border-zinc-200 dark:border-zinc-800">
+            <div className="flex items-center gap-2">
+              <BookOpen className={`w-4 h-4 ${themeStyles.iconColor}`} aria-hidden="true" />
+              <h2 id="docs-heading" className="text-xl font-bold text-zinc-900 dark:text-white tracking-tight">
+                Technical Guides
+              </h2>
+            </div>
+            <span className="text-xs text-zinc-600 dark:text-zinc-400">
+              Click a topic to expand
+            </span>
           </div>
 
-          <div className="space-y-6">
+          <div className="space-y-3">
             {documentation.map((doc, idx) => (
-              <article
+              <details
                 key={doc.slug || idx}
                 id={doc.slug}
-                className="p-6 sm:p-8 rounded-2xl bg-white dark:bg-[#060a12] border border-zinc-200 dark:border-zinc-800 space-y-4 shadow-sm"
+                className="group rounded-2xl bg-white dark:bg-[#070c14] border border-zinc-200 dark:border-zinc-800 overflow-hidden shadow-sm"
               >
-                <div className="flex items-center justify-between gap-4 pb-3 border-b border-zinc-100 dark:border-zinc-800/80">
-                  <h3 className="text-lg sm:text-xl font-bold text-zinc-900 dark:text-white">
-                    {doc.title}
-                  </h3>
-                  <span className={`text-[10px] px-2.5 py-0.5 rounded-full font-mono uppercase font-bold border shrink-0 ${themeStyles.accentBg}`}>
-                    Section {idx + 1}
-                  </span>
-                </div>
-
-                <MarkdownContent content={doc.content} />
-
-                {doc.codeSnippet && (
-                  <div className="relative rounded-xl overflow-hidden border border-zinc-200 dark:border-zinc-800 bg-zinc-950 text-zinc-100 font-mono text-xs my-4 shadow-md">
-                    <div className="flex items-center justify-between px-4 py-2 bg-zinc-900 border-b border-zinc-800 text-[11px] text-zinc-400">
-                      <div className="flex items-center gap-2">
-                        <Terminal className="w-3.5 h-3.5 text-zinc-400" />
-                        <span>{doc.codeLanguage || "code"}</span>
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() => handleCopy(doc.codeSnippet!, doc.slug)}
-                        aria-label={`Copy ${doc.title} code snippet`}
-                        className="flex items-center gap-1.5 px-2 py-0.5 rounded bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition-colors"
-                      >
-                        {copiedSlug === doc.slug ? (
-                          <>
-                            <CheckCheck className="w-3 h-3 text-emerald-400" />
-                            <span className="text-emerald-400">Copied!</span>
-                          </>
-                        ) : (
-                          <>
-                            <Copy className="w-3 h-3" />
-                            <span>Copy</span>
-                          </>
-                        )}
-                      </button>
-                    </div>
-                    <pre className="p-4 overflow-x-auto text-xs leading-relaxed text-zinc-200">
-                      <code>{doc.codeSnippet}</code>
-                    </pre>
+                <summary className="flex items-center justify-between gap-4 p-5 cursor-pointer list-none hover:bg-zinc-50 dark:hover:bg-zinc-900/60 transition-colors">
+                  <div className="flex items-center gap-3 min-w-0">
+                    <span
+                      className={`text-[11px] px-2.5 py-0.5 rounded-full font-mono font-semibold border shrink-0 ${themeStyles.accentBg}`}
+                    >
+                      Guide {idx + 1}
+                    </span>
+                    <h3 className="text-sm sm:text-base font-bold text-zinc-900 dark:text-white truncate">
+                      {doc.title}
+                    </h3>
                   </div>
-                )}
-              </article>
+                  <ChevronDown
+                    className="w-4 h-4 text-zinc-500 dark:text-zinc-400 shrink-0 transition-transform duration-200 group-open:rotate-180"
+                    aria-hidden="true"
+                  />
+                </summary>
+
+                <div className="px-5 sm:px-6 pb-6 pt-4 border-t border-zinc-100 dark:border-zinc-800/80 space-y-4">
+                  <MarkdownContent content={doc.content} />
+
+                  {doc.codeSnippet && (
+                    <div className="relative rounded-xl overflow-hidden border border-zinc-200 dark:border-zinc-800 bg-zinc-950 text-zinc-100 font-mono text-xs shadow-sm">
+                      <div className="flex items-center justify-between px-4 py-2 bg-zinc-900 border-b border-zinc-800 text-xs text-zinc-400">
+                        <div className="flex items-center gap-2">
+                          <Terminal className="w-3.5 h-3.5 text-zinc-400" aria-hidden="true" />
+                          <span>{doc.codeLanguage || "code"}</span>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => handleCopy(doc.codeSnippet!, doc.slug)}
+                          aria-label={`Copy ${doc.title} code snippet`}
+                          className="flex items-center gap-1.5 px-2 py-0.5 rounded bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition-colors"
+                        >
+                          {copiedSlug === doc.slug ? (
+                            <>
+                              <CheckCheck className="w-3 h-3 text-emerald-400" aria-hidden="true" />
+                              <span className="text-emerald-400">Copied</span>
+                            </>
+                          ) : (
+                            <>
+                              <Copy className="w-3 h-3" aria-hidden="true" />
+                              <span>Copy</span>
+                            </>
+                          )}
+                        </button>
+                      </div>
+                      <pre className="p-4 overflow-x-auto text-xs leading-relaxed text-zinc-200">
+                        <code>{doc.codeSnippet}</code>
+                      </pre>
+                    </div>
+                  )}
+                </div>
+              </details>
             ))}
           </div>
         </section>

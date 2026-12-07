@@ -62,6 +62,8 @@ export function ItemJsonLd({
       : {}),
     applicationCategory: category,
     operatingSystem,
+    inLanguage: "en-US",
+    isAccessibleForFree: true,
     ...(softwareVersion ? { softwareVersion } : {}),
     ...(codeRepository ? { codeRepository, sameAs: codeRepository } : {}),
     ...(downloadUrl ? { downloadUrl } : {}),
@@ -70,6 +72,13 @@ export function ItemJsonLd({
       "@type": "Person",
       name: PERSONAL_INFO.name,
       url: baseUrl,
+    },
+    publisher: {
+      "@id": `${baseUrl}/#person`,
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${baseUrl}${url}`,
     },
     isPartOf: {
       "@id": `${baseUrl}/#website`,

@@ -80,7 +80,6 @@ export default async function ProjectDetailPage({ params }: Props) {
         <ItemHero
           title={proj.title}
           tagline={proj.tagline}
-          description={proj.description}
           category={proj.category}
           status="Production Ready"
           versionOrPlatform={proj.techStack.slice(0, 3).join(" • ")}
@@ -100,6 +99,7 @@ export default async function ProjectDetailPage({ params }: Props) {
         <ItemGallery gallery={proj.gallery} title={proj.title} theme="red" />
 
         <ItemDocSections
+          overview={proj.description}
           features={proj.highlights}
           specifications={proj.specifications}
           documentation={proj.documentation}

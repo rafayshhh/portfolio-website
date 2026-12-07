@@ -4,8 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { MinecraftCreation } from "@/data/mods";
-import { ArrowRight, Check, Download, Image as ImageIcon, Sparkles } from "lucide-react";
-import { CurseForgeIcon, GithubIcon } from "@/components/icons/BrandIcons";
+import { ArrowRight, Download, Image as ImageIcon, Sparkles } from "lucide-react";
 
 interface ModsDirectoryClientProps {
   mods: MinecraftCreation[];
@@ -32,13 +31,18 @@ export function ModsDirectoryClient({ mods }: ModsDirectoryClientProps) {
   });
 
   return (
-    <div className="space-y-8 font-sans">
+    <div className="space-y-6 font-sans">
       {/* Interactive Filter Tabs */}
-      <div className="flex flex-wrap items-center gap-1.5 p-1.5 rounded-2xl bg-zinc-100 dark:bg-[#08150c] border border-zinc-200 dark:border-emerald-500/25 w-fit">
+      <div
+        role="group"
+        aria-label="Filter Minecraft mods"
+        className="flex flex-wrap items-center gap-1.5 p-1.5 rounded-2xl bg-zinc-100 dark:bg-[#08150c] border border-zinc-200 dark:border-emerald-500/25 w-fit"
+      >
         {FILTERS.map((tab) => (
           <button
             key={tab.id}
             type="button"
+            aria-pressed={filter === tab.id}
             onClick={() => setFilter(tab.id)}
             className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-colors cursor-pointer ${
               filter === tab.id
@@ -51,8 +55,8 @@ export function ModsDirectoryClient({ mods }: ModsDirectoryClientProps) {
         ))}
       </div>
 
-      {/* Mods Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      {/* Scannable Mods Grid */}
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {filtered.map((mod) => {
           const editedPrimary = mod.gallery.find((g) => g.isPrimary) || mod.gallery[0];
           const coverSrc = editedPrimary?.src || mod.icon;
@@ -75,7 +79,7 @@ export function ModsDirectoryClient({ mods }: ModsDirectoryClientProps) {
                       src={coverSrc}
                       alt={editedPrimary?.alt || `${mod.title} icon`}
                       fill
-                      sizes="(max-width: 768px) 100vw, 50vw"
+                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className={
                         isIconOnly
                           ? "object-contain p-5 group-hover:scale-105 transition-transform duration-300"
@@ -85,112 +89,57 @@ export function ModsDirectoryClient({ mods }: ModsDirectoryClientProps) {
                     <div className="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-black/75 backdrop-blur-sm border border-white/10 text-[11px] font-medium text-white flex items-center gap-1.5">
                       {mod.gallery.length > 0 ? (
                         <>
-                          <ImageIcon className="w-3.5 h-3.5 text-emerald-400" />
-                          <span>{mod.gallery.length} Edited Slides</span>
+                          <ImageIcon className="w-3.5 h-3.5 text-emerald-400" aria-hidden="true" />
+                          <span>{mod.gallery.length} Visuals</span>
                         </>
                       ) : (
                         <>
-                          <Sparkles className="w-3.5 h-3.5 text-emerald-400" />
-                          <span>Interactive Preview</span>
+                          <Sparkles className="w-3.5 h-3.5 text-emerald-400" aria-hidden="true" />
+                          <span>Live Demo</span>
                         </>
                       )}
                     </div>
                   </Link>
                 )}
 
-                <div className="p-6 sm:p-7 space-y-4">
-                  {/* Meta Badges */}
-                  <div className="flex flex-wrap items-center justify-between gap-2 font-mono">
-                    <div className="flex flex-wrap gap-1.5">
-                      {mod.loaders?.map((loader) => (
-                        <span
-                          key={loader}
-                          className="text-[11px] px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700/40 font-bold"
-                        >
-                          {loader}
-                        </span>
-                      ))}
-                      {mod.minecraftVersions?.slice(-2).map((ver) => (
-                        <span
-                          key={ver}
-                          className="text-[11px] px-2 py-0.5 rounded-full bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 border border-zinc-200 dark:border-zinc-800"
-                        >
-                          {ver}
-                        </span>
-                      ))}
-                    </div>
-                    {mod.downloadCount && (
-                      <span className="text-[11px] text-zinc-700 dark:text-emerald-300/90 font-semibold font-sans">
-                        {mod.downloadCount}
-                      </span>
-                    )}
+                <div className="p-5 sm:p-6 space-y-2.5">
+                  <div className="flex items-center justify-between gap-2 text-xs">
+                    <span className="px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-700/40 font-semibold font-mono text-[11px]">
+                      {mod.loaders?.join(" / ")}
+                    </span>
+                    <span className="text-zinc-600 dark:text-zinc-400 font-medium text-[11px]">
+                      {mod.downloadCount || mod.minecraftVersions?.slice(-1)[0]}
+                    </span>
                   </div>
 
-                  <div>
-                    <Link href={`/minecraft/mods/${mod.id}`}>
-                      <h2 className="text-xl font-bold text-zinc-900 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-300 transition-colors">
-                        {mod.title}
-                      </h2>
-                    </Link>
-                    <p className="text-xs text-emerald-700 dark:text-emerald-400 font-semibold mt-1">
-                      {mod.tagline}
-                    </p>
-                    <p className="text-xs sm:text-sm text-zinc-600 dark:text-zinc-300 mt-2.5 leading-relaxed">
-                      {mod.description}
-                    </p>
-                  </div>
+                  <h2 className="text-lg font-bold text-zinc-900 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-300 transition-colors">
+                    <Link href={`/minecraft/mods/${mod.id}`}>{mod.title}</Link>
+                  </h2>
 
-                  <ul className="space-y-1.5 pt-3 border-t border-zinc-100 dark:border-emerald-900/40">
-                    {mod.features.slice(0, 4).map((feature, idx) => (
-                      <li key={idx} className="flex items-start gap-2 text-xs text-zinc-700 dark:text-zinc-300">
-                        <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
-                        <span>{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
+                  <p className="text-xs sm:text-sm text-zinc-600 dark:text-zinc-300 line-clamp-2 leading-relaxed">
+                    {mod.tagline}
+                  </p>
                 </div>
               </div>
 
-              {/* Card Footer Actions */}
-              <div className="px-6 pb-6 pt-4 border-t border-zinc-100 dark:border-emerald-900/40 flex flex-wrap items-center gap-2">
+              <div className="px-5 sm:px-6 pb-5 pt-3 border-t border-zinc-100 dark:border-emerald-900/40 flex items-center justify-between gap-2">
                 <Link
                   href={`/minecraft/mods/${mod.id}`}
                   className="px-4 py-2 rounded-xl text-xs font-bold bg-emerald-700 hover:bg-emerald-600 text-white shadow-sm transition-colors flex items-center gap-1.5"
                 >
-                  <span>View Mod &amp; Docs</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
+                  <span>View Details</span>
+                  <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                 </Link>
+
                 {mod.releaseUrl && (
                   <a
                     href={mod.releaseUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3.5 py-2 rounded-xl text-xs font-bold bg-zinc-900 dark:bg-zinc-800 hover:bg-zinc-800 dark:hover:bg-zinc-700 text-white border border-zinc-700 transition-colors flex items-center gap-1.5"
+                    className="px-3.5 py-2 rounded-xl text-xs font-semibold text-zinc-700 dark:text-emerald-300 hover:text-zinc-900 dark:hover:text-white bg-zinc-100 dark:bg-[#0f2416] hover:bg-zinc-200 dark:hover:bg-[#15311e] border border-zinc-200 dark:border-emerald-500/20 transition-colors flex items-center gap-1.5"
                   >
-                    <Download className="w-3.5 h-3.5" />
-                    <span>Download .jar</span>
-                  </a>
-                )}
-                {mod.curseForgeUrl && (
-                  <a
-                    href={mod.curseForgeUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="px-3.5 py-2 rounded-xl text-xs font-bold bg-[#c2410c] hover:bg-[#9a3412] text-white transition-colors flex items-center gap-1.5"
-                  >
-                    <CurseForgeIcon className="w-3.5 h-3.5" />
-                    <span>CurseForge</span>
-                  </a>
-                )}
-                {mod.githubUrl && (
-                  <a
-                    href={mod.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="px-3 py-2 rounded-xl text-xs font-semibold text-zinc-700 dark:text-emerald-300 hover:text-zinc-900 dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-[#122e1b] transition-colors flex items-center gap-1 border border-zinc-200 dark:border-emerald-500/20"
-                  >
-                    <GithubIcon className="w-3.5 h-3.5" />
-                    <span>Source</span>
+                    <Download className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>.jar</span>
                   </a>
                 )}
               </div>

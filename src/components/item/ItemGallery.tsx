@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useCallback } from "react";
+import React, { useState, useEffect, useCallback, useRef } from "react";
 import Image from "next/image";
 import { GalleryImage } from "@/data/types";
 import { X, ChevronLeft, ChevronRight, Maximize2, Image as ImageIcon } from "lucide-react";
@@ -13,6 +13,8 @@ export interface ItemGalleryProps {
 
 export function ItemGallery({ gallery, title, theme }: ItemGalleryProps) {
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+  const closeButtonRef = useRef<HTMLButtonElement | null>(null);
+  const lastTriggerRef = useRef<HTMLButtonElement | null>(null);
 
   const themeStyles = {
     cyan: {
@@ -47,6 +49,9 @@ export function ItemGallery({ gallery, title, theme }: ItemGalleryProps) {
 
   const handleClose = useCallback(() => {
     setLightboxIndex(null);
+    requestAnimationFrame(() => {
+      lastTriggerRef.current?.focus();
+    });
   }, []);
 
   useEffect(() => {
@@ -59,6 +64,7 @@ export function ItemGallery({ gallery, title, theme }: ItemGalleryProps) {
 
     if (lightboxIndex !== null) {
       document.body.style.overflow = "hidden";
+      closeButtonRef.current?.focus();
     } else {
       document.body.style.overflow = "";
     }
@@ -104,7 +110,10 @@ export function ItemGallery({ gallery, title, theme }: ItemGalleryProps) {
             <button
               key={img.src + idx}
               type="button"
-              onClick={() => setLightboxIndex(idx)}
+              onClick={(e) => {
+                lastTriggerRef.current = e.currentTarget;
+                setLightboxIndex(idx);
+              }}
               className="group relative text-left rounded-2xl overflow-hidden border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-[#070c14] cursor-pointer transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
             >
               <div
@@ -164,6 +173,7 @@ export function ItemGallery({ gallery, title, theme }: ItemGalleryProps) {
               {lightboxIndex + 1} / {gallery.length} • {gallery[lightboxIndex].alt}
             </span>
             <button
+              ref={closeButtonRef}
               type="button"
               onClick={handleClose}
               className="p-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white transition-colors"

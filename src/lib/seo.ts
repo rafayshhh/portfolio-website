@@ -14,6 +14,8 @@ export interface PageSeoOptions {
   keywords?: string[];
   image?: string;
   imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   type?: "website" | "profile" | "article";
   noIndex?: boolean;
 }
@@ -33,16 +35,23 @@ export function buildPageMetadata({
   keywords,
   image = DEFAULT_OG_IMAGE,
   imageAlt,
+  imageWidth,
+  imageHeight,
   type = "website",
   noIndex = false,
 }: PageSeoOptions): Metadata {
   const cleanTitle = normalizePageTitle(title);
   const fullOgTitle = absoluteTitle || `${cleanTitle} | RafayShhh`;
   const canonicalPath = path.startsWith("/") ? path : `/${path}`;
+  const resolvedWidth = imageWidth ?? (image === DEFAULT_OG_IMAGE ? 1200 : undefined);
+  const resolvedHeight = imageHeight ?? (image === DEFAULT_OG_IMAGE ? 630 : undefined);
 
   return {
     title: absoluteTitle ? { absolute: absoluteTitle } : cleanTitle,
     description,
+    authors: [{ name: "Muhammad Abdul Rafay (RafayShhh)", url: SITE_URL }],
+    creator: "RafayShhh",
+    publisher: "RafayShhh",
     ...(keywords && keywords.length > 0 ? { keywords } : {}),
     ...(noIndex ? { robots: { index: false, follow: true } } : {}),
     alternates: {
@@ -58,6 +67,7 @@ export function buildPageMetadata({
       images: [
         {
           url: image,
+          ...(resolvedWidth && resolvedHeight ? { width: resolvedWidth, height: resolvedHeight } : {}),
           alt: imageAlt || fullOgTitle,
         },
       ],

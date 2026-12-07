@@ -87,7 +87,6 @@ export default async function MinecraftModDetailPage({ params }: Props) {
         <ItemHero
           title={mod.title}
           tagline={mod.tagline}
-          description={mod.description}
           category={`Minecraft Mod (${mod.loaders?.join(", ") || "Fabric"})`}
           status={mod.status}
           versionOrPlatform={mod.minecraftVersions?.join(" • ")}
@@ -109,7 +108,7 @@ export default async function MinecraftModDetailPage({ params }: Props) {
 
         {/* Interactive Feature Previews */}
         {mod.id === "shhh-brightness-toggle" && (
-          <section className="space-y-3">
+          <section id="demo" className="space-y-3 scroll-mt-24">
             <div className="flex items-center gap-2 text-sm font-semibold text-emerald-700 dark:text-emerald-400">
               <Sliders className="w-4 h-4 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />
               <span>Interactive Lightmap Simulator — Press B to toggle or use controls</span>
@@ -127,8 +126,9 @@ export default async function MinecraftModDetailPage({ params }: Props) {
         {/* Mod Gallery */}
         <ItemGallery gallery={mod.gallery} title={mod.title} theme="emerald" />
 
-        {/* Features, Specifications, Dependencies, Keybindings, Commands, Deep Guides, FAQs */}
+        {/* Overview, Specifications, Dependencies, Keybindings, Commands, Technical Guides, FAQs */}
         <ItemDocSections
+          overview={mod.description}
           features={mod.features}
           specifications={mod.specifications}
           documentation={mod.documentation}

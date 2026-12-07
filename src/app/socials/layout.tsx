@@ -3,7 +3,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Socials, Profiles & Developer Channels",
+  title: "Socials & Developer Profiles — GitHub, CurseForge, Modrinth",
   description:
     "Verified developer profiles, channels, and social links for RafayShhh (Muhammad Abdul Rafay). Connect on GitHub, Discord, CurseForge, Modrinth, Chess.com, and X.",
   path: "/socials",

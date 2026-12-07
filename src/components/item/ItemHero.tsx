@@ -36,7 +36,6 @@ export interface ItemHeroProps {
 export function ItemHero({
   title,
   tagline,
-  description,
   category,
   status,
   versionOrPlatform,
@@ -77,6 +76,9 @@ export function ItemHero({
         "bg-red-700 hover:bg-red-600 text-white",
     },
   }[theme];
+
+  const secondaryBtnClass =
+    "px-4 py-2 rounded-xl text-xs font-semibold text-zinc-700 dark:text-zinc-200 hover:text-zinc-950 dark:hover:text-white bg-zinc-100 dark:bg-zinc-900 hover:bg-zinc-200 dark:hover:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 transition-colors flex items-center justify-center gap-2";
 
   return (
     <div className="relative font-sans">
@@ -123,9 +125,7 @@ export function ItemHero({
           </Link>
 
           <div className="flex flex-wrap items-center gap-2">
-            <span
-              className={`text-xs px-3 py-1 rounded-full border font-semibold ${themeStyles.accentBg}`}
-            >
+            <span className={`text-xs px-3 py-1 rounded-full border font-semibold ${themeStyles.accentBg}`}>
               {status}
             </span>
             {versionOrPlatform && (
@@ -136,42 +136,37 @@ export function ItemHero({
           </div>
         </div>
 
-        {/* Hero Card */}
-        <div className="p-6 sm:p-10 rounded-2xl bg-white dark:bg-[#070c14] border border-zinc-200 dark:border-zinc-800/80 shadow-sm">
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-8">
+        {/* Clean Hero Card */}
+        <div className="p-6 sm:p-9 rounded-2xl bg-white dark:bg-[#070c14] border border-zinc-200 dark:border-zinc-800/80 shadow-sm">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div className="flex flex-col sm:flex-row items-start gap-5">
               {image && (
-                <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border border-zinc-200 dark:border-zinc-800 bg-zinc-950 shrink-0 shadow-sm">
+                <div className="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden border border-zinc-200 dark:border-zinc-800 bg-zinc-950 shrink-0 shadow-sm">
                   <Image
                     src={image}
                     alt={`${title} icon`}
                     fill
-                    sizes="96px"
+                    sizes="80px"
                     priority
                     className="object-cover"
                   />
                 </div>
               )}
-              <div className="space-y-2.5">
+              <div className="space-y-2">
                 <span className={`text-xs font-semibold uppercase tracking-wider block ${themeStyles.accentText}`}>
                   {category}
                 </span>
-                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-zinc-900 dark:text-white tracking-tight">
+                <h1 className="text-3xl sm:text-4xl font-bold text-zinc-900 dark:text-white tracking-tight">
                   {title}
                 </h1>
-                <p className="text-sm sm:text-base text-zinc-800 dark:text-zinc-200 font-medium leading-relaxed max-w-2xl">
+                <p className="text-sm sm:text-base text-zinc-700 dark:text-zinc-300 leading-relaxed max-w-2xl">
                   {tagline}
                 </p>
-                {description && (
-                  <p className="text-xs sm:text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed max-w-2xl">
-                    {description}
-                  </p>
-                )}
               </div>
             </div>
 
-            {/* CTAs */}
-            <div className="flex flex-wrap md:flex-col gap-2.5 shrink-0 min-w-[210px]">
+            {/* Concise Action Stack */}
+            <div className="flex flex-wrap md:flex-col gap-2 shrink-0 min-w-[195px]">
               {playStoreUrl && (
                 <a
                   href={playStoreUrl}
@@ -189,7 +184,11 @@ export function ItemHero({
                   href={apkDownloadUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`px-5 py-2.5 rounded-xl text-xs font-semibold ${themeStyles.primaryBtn} transition-colors flex items-center justify-center gap-2 shadow-sm`}
+                  className={
+                    playStoreUrl
+                      ? secondaryBtnClass
+                      : `px-5 py-2.5 rounded-xl text-xs font-semibold ${themeStyles.primaryBtn} transition-colors flex items-center justify-center gap-2 shadow-sm`
+                  }
                 >
                   <Download className="w-4 h-4" aria-hidden="true" />
                   <span>Download Signed APK</span>
@@ -208,14 +207,30 @@ export function ItemHero({
                   <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
                 </a>
               )}
+              {(webAppUrl || demoUrl) && (
+                <a
+                  href={webAppUrl || demoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={
+                    !playStoreUrl && !apkDownloadUrl && !releaseUrl
+                      ? `px-5 py-2.5 rounded-xl text-xs font-semibold ${themeStyles.primaryBtn} transition-colors flex items-center justify-center gap-2 shadow-sm`
+                      : secondaryBtnClass
+                  }
+                >
+                  <ExternalLink className="w-4 h-4" aria-hidden="true" />
+                  <span>Open Live Platform</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                </a>
+              )}
               {curseForgeUrl && (
                 <a
                   href={curseForgeUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-5 py-2.5 rounded-xl text-xs font-semibold bg-[#c2410c] hover:bg-[#9a3412] text-white transition-colors flex items-center justify-center gap-2 shadow-sm"
+                  className={secondaryBtnClass}
                 >
-                  <CurseForgeIcon className="w-4 h-4" />
+                  <CurseForgeIcon className="w-4 h-4 text-[#c2410c] dark:text-[#fb923c]" />
                   <span>CurseForge Listing</span>
                   <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
                 </a>
@@ -225,26 +240,10 @@ export function ItemHero({
                   href={modrinthUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-5 py-2.5 rounded-xl text-xs font-semibold bg-[#047857] hover:bg-[#065f46] text-white transition-colors flex items-center justify-center gap-2 shadow-sm"
+                  className={secondaryBtnClass}
                 >
-                  <ModrinthIcon className="w-4 h-4" />
+                  <ModrinthIcon className="w-4 h-4 text-[#047857] dark:text-[#34d399]" />
                   <span>Modrinth Project</span>
-                  <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
-                </a>
-              )}
-              {(webAppUrl || demoUrl) && (
-                <a
-                  href={webAppUrl || demoUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`px-5 py-2.5 rounded-xl text-xs font-semibold ${
-                    !playStoreUrl && !apkDownloadUrl && !releaseUrl
-                      ? themeStyles.primaryBtn
-                      : "bg-zinc-900 dark:bg-zinc-800 hover:bg-zinc-800 dark:hover:bg-zinc-700 text-white border border-zinc-700"
-                  } transition-colors flex items-center justify-center gap-2 shadow-sm`}
-                >
-                  <ExternalLink className="w-4 h-4" aria-hidden="true" />
-                  <span>Open Live Platform</span>
                   <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
                 </a>
               )}
@@ -253,7 +252,7 @@ export function ItemHero({
                   href={githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-4 py-2.5 rounded-xl text-xs font-semibold text-zinc-700 dark:text-zinc-200 hover:text-zinc-950 dark:hover:text-white bg-zinc-100 dark:bg-zinc-800/80 hover:bg-zinc-200 dark:hover:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 transition-colors flex items-center justify-center gap-2"
+                  className={secondaryBtnClass}
                 >
                   <GithubIcon className="w-3.5 h-3.5" />
                   <span>Source Repository</span>

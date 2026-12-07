@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { Hero } from "@/components/sections/Hero";
 import { FeaturedBento } from "@/components/sections/FeaturedBento";
 import { SkillsSection } from "@/components/sections/SkillsSection";
-import { ContactSection } from "@/components/sections/ContactSection";
+import { HomeCtaBanner } from "@/components/sections/HomeCtaBanner";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
@@ -33,7 +33,7 @@ export default function HomePage() {
       <Hero />
       <FeaturedBento />
       <SkillsSection />
-      <ContactSection />
+      <HomeCtaBanner />
     </div>
   );
 }

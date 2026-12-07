@@ -7,7 +7,7 @@ import { ProjectsClientList } from "@/components/sections/ProjectsClientList";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Software & Web Projects",
+  title: "Software & AI Projects — BlogForge, P-Pointer & Web",
   description:
     "Explore BlogForge Studio, P-Pointer AI desktop agent, and open-source Next.js, TypeScript, and Python platforms engineered by RafayShhh.",
   path: "/projects",
@@ -38,7 +38,7 @@ export default function ProjectsPage() {
             Software &amp; AI Projects
           </h1>
           <p className="text-base sm:text-lg text-zinc-600 dark:text-zinc-300 mt-4 leading-relaxed">
-            Open-source publishing platforms, voice accessibility utilities, and full-stack web engineering built for reliability and clean code.
+            Open-source desktop AI tools, automation utilities, and static-first Next.js engineering.
           </p>
         </header>
 

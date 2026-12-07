@@ -13,9 +13,12 @@ import {
   Briefcase,
   Mail,
 } from "lucide-react";
-import { PERSONAL_INFO } from "@/data/socials";
+import { PERSONAL_INFO, SOCIAL_LINKS } from "@/data/socials";
 import { GithubIcon } from "@/components/icons/BrandIcons";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
+
+const GITHUB_URL =
+  SOCIAL_LINKS.find((s) => s.icon === "github")?.url || "https://github.com/RafayShhh";
 
 const NAV_ITEMS = [
   { name: "Overview", href: "/" },
@@ -39,6 +42,15 @@ export function Navbar() {
   useEffect(() => {
     setIsOpen(false);
   }, [pathname]);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setIsOpen(false);
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [isOpen]);
 
   const isRouteActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname?.startsWith(href);
@@ -118,7 +130,7 @@ export function Navbar() {
             <ThemeToggle />
 
             <a
-              href="https://github.com/rafayshhh"
+              href={GITHUB_URL}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="RafayShhh on GitHub"
@@ -145,6 +157,7 @@ export function Navbar() {
               className="p-2 rounded-xl text-zinc-700 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white bg-zinc-100 dark:bg-[#1a0812] border border-zinc-200 dark:border-[#250917] transition-colors"
               aria-label={isOpen ? "Close Navigation Menu" : "Open Navigation Menu"}
               aria-expanded={isOpen}
+              aria-controls="mobile-navigation"
             >
               {isOpen ? <X className="w-5 h-5 text-red-500" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -155,6 +168,7 @@ export function Navbar() {
       {/* Mobile Drawer */}
       {isOpen && (
         <nav
+          id="mobile-navigation"
           aria-label="Mobile navigation"
           className="md:hidden bg-white/98 dark:bg-[#0c0408]/98 border-b border-zinc-200 dark:border-[#250817] backdrop-blur-xl px-4 pt-3 pb-5 space-y-1.5 shadow-lg"
         >
@@ -184,7 +198,7 @@ export function Navbar() {
 
           <div className="pt-3 border-t border-zinc-200 dark:border-[#230816] grid grid-cols-2 gap-2">
             <a
-              href="https://github.com/rafayshhh"
+              href={GITHUB_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="py-2.5 px-3 rounded-xl text-xs font-semibold text-zinc-800 dark:text-zinc-200 bg-zinc-100 dark:bg-[#16060e] border border-zinc-200 dark:border-[#2b0c1c] flex items-center justify-center gap-1.5"

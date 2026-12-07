@@ -82,7 +82,6 @@ export default async function AppDetailPage({ params }: Props) {
         <ItemHero
           title={app.title}
           tagline={app.tagline}
-          description={app.description}
           category={app.category}
           status={app.status}
           versionOrPlatform={app.version}
@@ -106,6 +105,7 @@ export default async function AppDetailPage({ params }: Props) {
 
         {/* Detailed Documentation, Specs & FAQs */}
         <ItemDocSections
+          overview={app.description}
           features={app.features}
           specifications={app.specifications}
           documentation={app.documentation}
