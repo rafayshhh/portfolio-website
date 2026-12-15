@@ -2,43 +2,39 @@
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Frafayshhh%2Fportfolio-website)
 
-This repository contains the source code for the RafayShhh portfolio website (`rafayshhh.site`).
+[RafayShhh](https://rafayshhh.site) is my portfolio of Flutter apps, Minecraft mods and software projects. The site uses the Next.js App Router, TypeScript and Tailwind CSS.
 
-## 🚀 Overview
+## Update the portfolio
 
-A high-performance portfolio showcasing Minecraft modifications, native Android applications, and full-stack software projects. Designed with a focus on clean, lightweight, and bloat-free engineering.
+| Content | Source |
+| --- | --- |
+| Apps and software | [Apps](src/data/apps.ts) and [projects](src/data/projects.ts) |
+| Minecraft mods | [Mod listings](src/data/mods.ts) |
+| Work history and links | [Experience](src/data/experience.ts) and [socials](src/data/socials.ts) |
+| Shared data shapes | [Type definitions](src/data/types.ts) |
 
-## 🛠 Tech Stack
+Keep existing IDs stable when editing a listing. After adding an entry, open its card and refresh the detail page directly to verify the URL. Check any new images in [public](public) at mobile and desktop widths.
 
-- **Framework**: [Next.js](https://nextjs.org/) (App Router)
-- **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Deployment**: [Vercel](https://vercel.com/)
-- **Analytics**: [Vercel Analytics](https://vercel.com/analytics) & [Speed Insights](https://vercel.com/speed-insights)
+## Run locally
 
-## 📦 Getting Started
+```sh
+git clone https://github.com/rafayshhh/portfolio-website.git
+cd portfolio-website
+npm ci
+npm run dev
+```
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/rafayshhh/portfolio-website.git
-   cd portfolio-website
-   ```
+Open [localhost:3000](http://localhost:3000). Use [.env.example](.env.example) as a template for `.env.local`. Set `NEXT_PUBLIC_SITE_URL` for the target deployment. The [contact route](src/app/api/contact/route.ts) reads `RESEND_API_KEY`, `RESEND_FROM_EMAIL` and `CONTACT_RECEIVER_EMAIL` on the server. Keep local credentials out of Git.
 
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+## Production preview
 
-3. **Run the development server:**
-   ```bash
-   npm run dev
-   ```
+Stop the development server before starting the preview. Check the homepage, one listing in each category, and the contact page.
 
-## 🔒 Security & Confidentiality
+```sh
+npm run build
+npm start
+```
 
-- **Secrets**: This project uses environment variables. **NEVER** commit your actual `.env` files to the repository. Use the provided `.env.example` as a template for required configuration.
-- **Environment Variables**: Sensitive API keys and configuration must be managed through Vercel's [Environment Variables dashboard](https://vercel.com/docs/projects/environment-variables).
-
-## 📄 License
+## Reuse
 
 This project is open-source, but please refrain from directly cloning the design/identity. Feel free to use the code as inspiration for your own projects!
