@@ -1,0 +1,48 @@
+{
+  "slug": "missing-resource-pack",
+  "title": "Why a 1.8.9 pack ZIP is missing from Resource Packs",
+  "summary": "Open the ZIP and look at its first level. The Bedwars archive should expose pack.mcmeta immediately. An extra folder around the entire pack can hide it from the menu.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Bedwars",
+  "product": "resource-packs",
+  "diagram": [
+    "Game profile",
+    "resourcepacks",
+    "pack.mcmeta"
+  ],
+  "alt": "Game profile → resourcepacks → pack.mcmeta",
+  "table": [
+    [
+      "Archive entry",
+      "Meaning"
+    ],
+    [
+      "pack.mcmeta",
+      "Metadata at root"
+    ],
+    [
+      "assets/minecraft/",
+      "Game assets"
+    ],
+    [
+      "MyPack/pack.mcmeta",
+      "Extra folder level"
+    ]
+  ],
+  "headings": [
+    "Find the active directory",
+    "Inspect without extracting",
+    "Confirm activation"
+  ],
+  "body": [
+    "Launch Minecraft Java 1.8.9 using the installation where you want the pack. Go to Options → Resource Packs → Open resource pack folder. Compare that location with the directory you used. A custom profile may have a separate resourcepacks folder.",
+    "Open the downloaded archive in a ZIP viewer. A repository source archive usually includes project directories and documentation. The downloadable edition already has pack format 1 metadata at its root. Download the edition again if the archive is wrapped or incomplete.",
+    "Copy the unopened ZIP into the active directory and reopen the menu. Choose the edition’s portrait, disable other editions and click Done. If the pack appears but textures look unchanged, check for another selected pack overriding the same assets."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/minecraft-resource-packs"
+  ]
+}
