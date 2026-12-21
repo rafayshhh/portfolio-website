@@ -1,0 +1,52 @@
+{
+  "slug": "count-shulker-materials",
+  "title": "How many planks are missing when some are in a shulker?",
+  "summary": "Count loose planks and those inside carried boxes once each. With 24 loose and 18 stored toward a 57-plank wall, you need 15 more.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-builder",
+  "diagram": [
+    "24 loose",
+    "18 stored",
+    "15 short"
+  ],
+  "alt": "24 loose → 18 stored → 15 short",
+  "table": [
+    [
+      "Inventory",
+      "Available",
+      "Missing"
+    ],
+    [
+      "Loose only",
+      "24",
+      "33"
+    ],
+    [
+      "With box",
+      "42",
+      "15"
+    ],
+    [
+      "After collecting 15",
+      "57",
+      "0"
+    ]
+  ],
+  "headings": [
+    "Reconcile the checklist",
+    "Test whether the box is counted",
+    "Turn the shortage into a trip"
+  ],
+  "body": [
+    "Press K with the intended schematic active. Find the exact plank type. If the target is birch, a stack of spruce is irrelevant even if both appear as similar ghost blocks. Read the target and the available quantity separately.",
+    "In a controlled inventory start with the 24 loose planks. Pick up a box holding 18 more and check K again. When available reads 42, the stored planks are already included. Adding them again would produce 60 and incorrectly suggest three spare.",
+    "Collect 15 birch planks and confirm the shortfall reaches zero. Then move enough into an accessible slot before building. A material can count toward the shopping list while still being unavailable to a hotbar action."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/shhh-builder"
+  ]
+}
