@@ -1,7 +1,8 @@
 'use client'
 import {useState} from 'react'
 import {work} from '@/data/work'
-import {index} from '@/data/public.json'
+import catalog from '@/data/public.json'
+const {index}=catalog
 export default function Work({prefix=''}:{prefix?:string}){
  const [query,set]=useState(''),[status,select]=useState(''),[tech,filter]=useState('')
  const list=work.filter(w=>w.path.startsWith(prefix))

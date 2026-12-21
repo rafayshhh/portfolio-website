@@ -1,4 +1,5 @@
-import { index } from './public.json'
+import catalog from './public.json'
+const {index}=catalog
 export const origin = (process.env.NEXT_PUBLIC_SITE_URL || 'https://rafayshhh.site').replace(/\/+$/, '')
 export const full = '/minecraft/mods/shhh-brightness-toggle'
 export const packs = '/minecraft/resource-packs'

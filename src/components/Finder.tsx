@@ -1,6 +1,7 @@
 'use client'
 import {useState} from 'react'
-import {builds} from '@/data/public.json'
+import catalog from '@/data/public.json'
+const {builds}=catalog
 
 export default function Finder(){
  const [game,select]=useState('')
