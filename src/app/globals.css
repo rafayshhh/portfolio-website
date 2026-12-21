@@ -138,3 +138,8 @@ footer.frame{padding:3rem 0;border-top:1px solid var(--line);margin-top:6rem}
 .tile:hover{transform:translateY(-3px);border-color:var(--soft)}
 @media(max-width:700px){.mast{height:62px}.menu{display:grid;place-items:center;width:44px;height:44px}.mast nav{display:none}.mast nav.opened{display:grid;gap:0;position:absolute;inset:100% 0 auto;padding:16px;background:var(--card);box-shadow:0 15px 30px #0002}.mast nav a{padding:12px}.controls{gap:.7rem}.kicker{font-size:11px}.controls label{max-width:100%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.journal{max-width:740px;line-height:1.78;overflow-wrap:anywhere}
+.journal h1{font-size:clamp(36px,5vw,66px)}
+.journal h2{font-size:clamp(27px,3vw,38px)}
+.journal p{color:var(--ink)}
+.journal img{margin-block:2em;border-radius:18px}
