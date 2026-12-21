@@ -59,6 +59,7 @@ export function ContactSection({ headingTag = "h2" }: ContactSectionProps) {
       }
 
       setStatus("success");
+      document.dispatchEvent(new Event("accepted"));
       setFormData({ name: "", email: "", subject: "", message: "", honeypot: "" });
     } catch (err: unknown) {
       setStatus("error");

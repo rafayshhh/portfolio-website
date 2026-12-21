@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/inter/index.css";
-import { Analytics } from "@vercel/analytics/react";
-import { SpeedInsights } from "@vercel/speed-insights/next";
+import Measurement from "@/components/Measurement";
 import "./globals.css";
 import { ThemeProvider } from "@/context/ThemeContext";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -101,8 +100,7 @@ export default function RootLayout({
       <body>
         <ThemeProvider>
           {children}
-          <Analytics />
-          <SpeedInsights />
+          <Measurement />
         </ThemeProvider>
       </body>
     </html>
