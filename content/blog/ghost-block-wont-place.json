@@ -1,0 +1,53 @@
+{
+  "slug": "ghost-block-wont-place",
+  "title": "Why won’t Printer place the block under my crosshair?",
+  "summary": "Stop with P and isolate one reachable ghost beside a solid block. Keep the matching material in the hotbar so you can separate selection trouble from a placement problem.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-printer",
+  "diagram": [
+    "Reach",
+    "Support",
+    "Hotbar"
+  ],
+  "alt": "Reach → Support → Hotbar",
+  "table": [
+    [
+      "Check",
+      "Controlled change"
+    ],
+    [
+      "Target",
+      "Aim at one nearby ghost"
+    ],
+    [
+      "Support",
+      "Use a solid adjacent face"
+    ],
+    [
+      "Selection",
+      "Put matching block on hotbar"
+    ],
+    [
+      "Orientation",
+      "Check first stair from side"
+    ]
+  ],
+  "headings": [
+    "Establish a simple target",
+    "Watch the selected slot",
+    "Compare a harder block"
+  ],
+  "body": [
+    "In a local world where placement assistance is allowed, load the build through Builder. Pick an ordinary full block on the first layer. Check that you can reach its support face and that the target space is clear. A distant ghost is a preview, not evidence of reach.",
+    "Choose Point and Place in O. Start with P and aim at the test block. If selection never changes, check the exact block type and hotbar contents. A carried shulker can satisfy the materials checklist without supplying a usable slot.",
+    "After the plain block works, try the first facing-sensitive stair. Look away and stop with P to inspect it. If this works locally but fails elsewhere, check permissions and server restrictions before continuing. Leave assistance off where the rules are unclear."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/shhh-printer",
+    "https://github.com/rafayshhh/shhh-builder"
+  ]
+}
