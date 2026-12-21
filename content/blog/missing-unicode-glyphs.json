@@ -1,0 +1,53 @@
+{
+  "slug": "missing-unicode-glyphs",
+  "title": "Why fancy text turns into boxes on another phone",
+  "summary": "Paste an ordinary A beside 𝐀. If only the second becomes a box, check the receiving app’s font coverage before changing the keyboard.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Typography",
+  "product": "kreate-typography",
+  "diagram": [
+    "A",
+    "U+1D400",
+    "Check fallback"
+  ],
+  "alt": "A → U+1D400 → Check fallback",
+  "table": [
+    [
+      "Sample",
+      "Code point",
+      "Meaning"
+    ],
+    [
+      "A",
+      "U+0041",
+      "Latin capital A"
+    ],
+    [
+      "𝐀",
+      "U+1D400",
+      "Mathematical bold capital A"
+    ],
+    [
+      "□",
+      "U+25A1",
+      "A literal white square"
+    ]
+  ],
+  "headings": [
+    "Identify what travelled",
+    "Try two destinations",
+    "Keep a readable version"
+  ],
+  "body": [
+    "A missing-glyph box is a drawing the renderer supplies when it cannot find a shape. A literal square is a character in its own right. Copy the suspicious text back into a Unicode inspector and check the value. A surviving U+1D400 means the original styled character made it through.",
+    "Paste the same pair into a plain note and the intended profile field. If the note works, the app may use a different font or fallback chain. Save and reopen the profile. A changed value after saving suggests a text transformation or input restriction.",
+    "For a name or handle keep a plain line such as Rafay available. Use a decorative version as an optional accent. If both copies fail, send plain text first and test individual characters later."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/kreate-typography-showcase",
+    "https://www.unicode.org/faq/unsup_char.html"
+  ]
+}
