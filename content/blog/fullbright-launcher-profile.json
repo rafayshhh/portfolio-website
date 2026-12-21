@@ -1,0 +1,48 @@
+{
+  "slug": "fullbright-launcher-profile",
+  "title": "Which Fullbright JAR belongs in my launcher profile?",
+  "summary": "Read the installation you actually launch. Two players on Minecraft 1.21.1 can need different files even when both see mod version 1.0.0.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-brightness-toggle",
+  "diagram": [
+    "1.21.1",
+    "Fabric",
+    "Fabric API"
+  ],
+  "alt": "1.21.1 → Fabric → Fabric API",
+  "table": [
+    [
+      "Game",
+      "Loader choices"
+    ],
+    [
+      "1.8.9",
+      "Forge"
+    ],
+    [
+      "1.21.1",
+      "Fabric, Forge, NeoForge"
+    ],
+    [
+      "26.4",
+      "Fabric, NeoForge"
+    ]
+  ],
+  "headings": [
+    "Separate the numbers",
+    "Walk through a profile",
+    "Check the destination"
+  ],
+  "body": [
+    "In a tag such as v1.0.0+mc1.21.1-forge, the first number tracks changes to Fullbright. The part after mc identifies Minecraft. The suffix identifies Forge. Other tags omit the suffix, so follow the loader column when the filename leaves you guessing.",
+    "Suppose the launcher opens Fabric 1.21.1. Select that game below, choose Fabric and check that the release matches. Add Fabric API for the same game. If your other installation runs Forge 1.8.9, reset the selection first. The only supported option there is Forge.",
+    "Open the installation’s game directory before copying anything. A custom directory can have its own mods folder even if the launcher is shared. Restart that installation and search Key Binds for brightness. An unavailable loader in the table is a reason to stop, even when a newer game has a release for it."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/shhh-brightness-toggle"
+  ]
+}
