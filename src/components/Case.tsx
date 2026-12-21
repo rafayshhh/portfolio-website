@@ -1,3 +1,4 @@
+import ObjectViewer from "./ObjectViewer";
 import { work, origin, full, packs } from "@/data/work";
 import { posts, schema } from "@/lib/posts";
 import { notFound } from "next/navigation";
@@ -87,6 +88,14 @@ export default function Case({ path }: { path: string }) {
         </div>
         <p style={{ fontSize: "1.35em" }}>{w.summary}</p>
         <p>{w.detail}</p>
+        {[
+          "64trace",
+          "calculator-150-tools",
+          "kreate-typography",
+          "joe",
+          "blogforge-studio",
+          "p-pointer-agent",
+        ].includes(w.slug) && <ObjectViewer slug={w.slug} title={w.title} />}
         {mod && (
           <p>
             Minecraft Java 26.3 · Java 25 · Fabric 0.20.1+ · Fabric API for
