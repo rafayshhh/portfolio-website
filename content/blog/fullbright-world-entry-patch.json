@@ -1,0 +1,53 @@
+{
+  "slug": "fullbright-world-entry-patch",
+  "title": "Which Fullbright builds need the 1.0.1 patch?",
+  "summary": "Check the loader before replacing a crashing JAR. Three specific profiles have a 1.0.1 replacement for problems entering a world or opening settings.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-brightness-toggle",
+  "diagram": [
+    "Crash",
+    "Match pair",
+    "Replace JAR"
+  ],
+  "alt": "Crash → Match pair → Replace JAR",
+  "table": [
+    [
+      "Game",
+      "Patched loader",
+      "Mod"
+    ],
+    [
+      "1.21.10",
+      "Fabric",
+      "1.0.1"
+    ],
+    [
+      "1.20.6",
+      "Fabric",
+      "1.0.1"
+    ],
+    [
+      "1.19.2",
+      "Forge",
+      "1.0.1"
+    ]
+  ],
+  "headings": [
+    "Read across the row",
+    "Try a reversible change",
+    "When the patch is already present"
+  ],
+  "body": [
+    "On Minecraft 1.19.2 the Forge column points to 1.0.1 while Fabric stays on 1.0.0. Taking the larger number across the entire row would cross loaders. The same trap appears in reverse when comparing Fabric with NeoForge on 1.20.6.",
+    "Back up the world and use a test profile. Close Minecraft, move the earlier JAR outside mods and put the replacement in its place. Keep the same loader and dependencies. Try opening settings, then entering a disposable world. Record which operation fails.",
+    "Check for duplicate copies and save the first relevant error from the log. Remove personal paths before sharing. A crash on a different loader or after a different action needs separate evidence. Include the exact combination rather than reporting only the release number."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/shhh-brightness-toggle",
+    "https://github.com/rafayshhh/shhh-brightness-toggle/blob/main/CHANGELOG.md"
+  ]
+}
