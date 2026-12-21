@@ -1,0 +1,53 @@
+{
+  "slug": "builder-or-printer",
+  "title": "Do I need Shhh Printer to build from a schematic?",
+  "summary": "Builder works alone. Add Printer only when you want assisted placement and the world permits it. Printer depends on an active Builder preview.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-printer",
+  "diagram": [
+    "Builder",
+    "Aligned ghost",
+    "Optional Printer"
+  ],
+  "alt": "Builder → Aligned ghost → Optional Printer",
+  "table": [
+    [
+      "Task",
+      "Builder alone",
+      "With Printer"
+    ],
+    [
+      "View layers",
+      "Yes",
+      "Yes"
+    ],
+    [
+      "Check materials",
+      "K",
+      "K"
+    ],
+    [
+      "Place at target",
+      "Manual",
+      "Assisted"
+    ]
+  ],
+  "headings": [
+    "Try one block manually",
+    "Add assistance deliberately",
+    "Check the result"
+  ],
+  "body": [
+    "Load a stair schematic with V and align it with the ground. Middle-click the first ghost to select matching material in the hotbar. Place it and inspect the facing. For a server that requires manual placement, this is where to stay.",
+    "On Fabric 26.3 both mods need Fabric API. Printer also requires Builder 1.0.0 or later. In a permitted test world, open O and choose Point and Place. Aim at a supported ghost and press P. Look away to pause targeting and press P again to stop.",
+    "Inspect the first stair from the side. A correctly selected block can still face the wrong way for your design. Stop before adjusting the schematic. A preset called Public Server does not grant permission to automate."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/shhh-printer",
+    "https://github.com/rafayshhh/shhh-builder"
+  ]
+}
