@@ -1,0 +1,53 @@
+{
+  "slug": "negative-number-squared",
+  "title": "Why −3² and (−3)² can give opposite answers",
+  "summary": "Put parentheses around the negative number if you want the sign included in the base. Squaring negative three gives nine. Negating the square of three gives negative nine.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Math",
+  "product": "calculator-150-tools",
+  "diagram": [
+    "Choose base",
+    "Square",
+    "Apply sign"
+  ],
+  "alt": "Choose base → Square → Apply sign",
+  "table": [
+    [
+      "Expression",
+      "Expanded",
+      "Result"
+    ],
+    [
+      "(−3)²",
+      "(−3) × (−3)",
+      "9"
+    ],
+    [
+      "−(3²)",
+      "−(3 × 3)",
+      "−9"
+    ],
+    [
+      "(−3)³",
+      "(−3) × (−3) × (−3)",
+      "−27"
+    ]
+  ],
+  "headings": [
+    "Check what the display groups",
+    "Be explicit when moving into code",
+    "Catch the error in a table"
+  ],
+  "body": [
+    "A sign-change key may create a signed entry. A subtraction key may start a different expression. Inspect the displayed base before you press square. If the interface is unclear, multiply the signed number by itself as an independent test.",
+    "JavaScript rejects an ungrouped unary minus immediately before an exponentiation base, as in -3 ** 2. Write (-3) ** 2 or -(3 ** 2). A calculator with a different parser may accept the ungrouped input and choose its own precedence.",
+    "Evaluate x² at −3 and 3. Both outputs must agree. If your table gives −9 on the left, inspect how the negative value was substituted. Parenthesize the whole replacement every time."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/kreatecalc",
+    "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Exponentiation"
+  ]
+}
