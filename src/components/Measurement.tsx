@@ -9,11 +9,10 @@ const id=process.env.NEXT_PUBLIC_GA4_ID
 const google=!!id&&/^G-[A-Z0-9]+$/.test(id)
 const production=process.env.NEXT_PUBLIC_VERCEL_ENV==='production'
 type EventName='demo_used'|'guide_product_click'|'build_selected'|'release_click'|'store_click'|'project_outbound'|'contact_success'
-declare global {interface Window{dataLayer?:unknown[]}}
+declare global {interface Window{gtag?:(...args:unknown[])=>void}}
 function send(...args:unknown[]){
  if(!google||!args.length)return
- window.dataLayer??=[]
- window.dataLayer.push(arguments)
+ window.gtag?.(...args)
 }
 export default function Measurement(){
  const path=usePathname()
