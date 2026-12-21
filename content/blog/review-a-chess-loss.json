@@ -1,0 +1,49 @@
+{
+  "slug": "review-a-chess-loss",
+  "title": "How to review a loss by finding one missed threat",
+  "summary": "Stop one move before the finish and ask what the opponent could already threaten. In 1. f3 e5 2. g4 Qh4#, the queen’s route becomes possible before White pushes the g-pawn.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Chess",
+  "product": "64trace",
+  "diagram": [
+    "f3",
+    "e5",
+    "g4 allows mate"
+  ],
+  "alt": "f3 → e5 → g4 allows mate",
+  "table": [
+    [
+      "Position",
+      "New fact"
+    ],
+    [
+      "After f3",
+      "f2 is vacant"
+    ],
+    [
+      "After e5",
+      "The queen can reach h4"
+    ],
+    [
+      "After g4",
+      "The g-pawn cannot block on g3"
+    ]
+  ],
+  "headings": [
+    "Replay the threat backwards",
+    "Compare one alternative",
+    "Write a reusable question"
+  ],
+  "body": [
+    "Use the board to reach the last move. From h4 trace g3, f2 and e1. The king is on e1 and the two intervening squares are empty. Check whether White can capture the queen, interrupt the line or move the king. None works in this position.",
+    "Go back to Black’s first move. Try 2. g3 as a thought experiment. A white pawn now occupies g3 and attacks h4. The same queen move would no longer deliver mate. This comparison isolates the geometry without claiming g3 is the strongest move.",
+    "Before pushing a pawn near my king, which diagonal opens and can I still block it? Put that question beside move two. It is specific enough to use in the next game and requires no invented engine evaluation."
+  ],
+  "related": [],
+  "evidence": [
+    "https://www.chess.com/terms/fools-mate",
+    "https://github.com/jhlywa/chess.js"
+  ]
+}
