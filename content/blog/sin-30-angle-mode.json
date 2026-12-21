@@ -1,0 +1,53 @@
+{
+  "slug": "sin-30-angle-mode",
+  "title": "Why sin(30) gives a negative result instead of 0.5",
+  "summary": "Choose degrees for a 30° angle. In radians the same input means nearly five full turns, and the sine is about −0.98803162.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Math",
+  "product": "calculator-150-tools",
+  "diagram": [
+    "30 degrees",
+    "π / 6 rad",
+    "0.5"
+  ],
+  "alt": "30 degrees → π / 6 rad → 0.5",
+  "table": [
+    [
+      "Mode",
+      "Input",
+      "Sine"
+    ],
+    [
+      "Degrees",
+      "30",
+      "0.5"
+    ],
+    [
+      "Radians",
+      "30",
+      "−0.98803162"
+    ],
+    [
+      "Radians",
+      "π / 6",
+      "0.5"
+    ]
+  ],
+  "headings": [
+    "Check the mode with a familiar angle",
+    "Convert once",
+    "Reproduce the discrepancy"
+  ],
+  "body": [
+    "Open the scientific calculator and try sin(90). In degree mode it should give 1. If your problem uses radians, leave the calculator in that mode and convert the angle instead. A full turn is 360 degrees or 2π radians.",
+    "Multiply 30 by π and divide by 180. Cancelling 30 gives π/6. Enter the entire quotient inside the sine function. Dividing sin(π) by six evaluates a different expression and lands near zero.",
+    "Use the web example with 30 and switch between Degrees and Radians without editing the input. The preview converts degrees before calling Math.sin. If you have already converted to radians yourself, select Radians to avoid converting twice."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/kreatecalc",
+    "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/sin"
+  ]
+}
