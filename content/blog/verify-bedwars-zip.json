@@ -1,0 +1,48 @@
+{
+  "slug": "verify-bedwars-zip",
+  "title": "How to verify a Bedwars ZIP with PowerShell",
+  "summary": "Compare the SHA-256 of your unopened ZIP with the checksum for the same edition. Windows can append a number to a duplicate filename without changing its contents.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Bedwars",
+  "product": "resource-packs",
+  "diagram": [
+    "ZIP bytes",
+    "Get-FileHash",
+    "Compare hex"
+  ],
+  "alt": "ZIP bytes → Get-FileHash → Compare hex",
+  "table": [
+    [
+      "Edition",
+      "Expected digest prefix"
+    ],
+    [
+      "8×8",
+      "ea774eba"
+    ],
+    [
+      "16×16",
+      "a11c230b"
+    ],
+    [
+      "32×32",
+      "f9fc5503"
+    ]
+  ],
+  "headings": [
+    "Pick the matching reference",
+    "Hash the actual file",
+    "Investigate a mismatch"
+  ],
+  "body": [
+    "Open the Bedwars release and download the .sha256 file for the resolution you chose. Open it as text. The short prefixes above help spot a mix-up between editions. You need the entire 64-character digest for the comparison.",
+    "Open PowerShell in Downloads. Type Get-FileHash -Algorithm SHA256 -LiteralPath followed by a space and the quoted ZIP filename. For a local file named pack.zip the full command is Get-FileHash -Algorithm SHA256 -LiteralPath \"pack.zip\". Compare the Hash field, ignoring letter case.",
+    "Check the edition and confirm you selected the original ZIP rather than a re-compressed folder. Download it again from the release and repeat. If the full values still differ, leave the pack disabled and report the filename and both digests. A matching digest confirms agreement with that reference only."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/minecraft-resource-packs"
+  ]
+}
