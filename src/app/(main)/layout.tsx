@@ -5,16 +5,18 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <Shell />
       <main id="main">{children}</main>
       <footer className="frame controls">
-        <a className="brand" href="/">
+        <Link className="brand" href="/">
           RafayShhh
-        </a>
-        <a href="/work">Work</a>
-        <a href="/minecraft">Minecraft</a>
-        <a href="/experience">Experience</a>
-        <a href="/socials">Socials</a>
+        </Link>
+        <Link href="/work">Work</Link>
+        <Link href="/minecraft">Minecraft</Link>
+        <Link href="/experience">Experience</Link>
+        <Link href="/socials">Socials</Link>
         <a href="https://github.com/rafayshhh">GitHub ↗</a>
-        <a href="/contact">Contact ↗</a>
+        <Link href="/contact">Contact ↗</Link>
       </footer>
     </>
   );
 }
+
+import Link from 'next/link'

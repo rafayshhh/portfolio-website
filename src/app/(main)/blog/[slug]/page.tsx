@@ -15,8 +15,8 @@ export default async function Guide(props:Props){
  const p=await find(props),w=destination(p),url=article(p)
  return <article className="studio frame journal">
  <script type="application/ld+json" dangerouslySetInnerHTML={{__html:schema({'@type':'BlogPosting',headline:p.title,description:p.summary,author:{'@type':'Person',name:p.author,url:origin+'/about'},datePublished:p.date,mainEntityOfPage:url,image:origin+'/art/'+p.slug})}}/>
- <a href="/blog">Field guides</a> / {p.category}
- <h1>{p.title}</h1><div>By <a href="/about">{p.author}</a> · <time>{p.date}</time> · {Math.ceil(p.body.join(' ').split(/\s+/).length/200)} min read</div>
+ <Link href="/blog">Field guides</Link> / {p.category}
+ <h1>{p.title}</h1><div>By <Link href="/about">{p.author}</Link> · <time>{p.date}</time> · {Math.ceil(p.body.join(' ').split(/\s+/).length/200)} min read</div>
  <p>{p.summary}</p>
  <Image unoptimized src={'/art/'+p.slug} alt={p.alt} width={1200} height={630} priority/>
  <nav className="controls" aria-label="Contents">{p.headings.map((h,i)=><a key={h} href={'#section-'+i}>{h}</a>)}</nav>
@@ -29,3 +29,5 @@ export default async function Guide(props:Props){
  <h2>Keep reading</h2>{related(p).map(q=><p key={q.slug}><a href={'/blog/'+q.slug}>{q.title}</a></p>)}
  </article>
 }
+
+import Link from 'next/link'

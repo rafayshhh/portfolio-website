@@ -15,10 +15,10 @@ export default function Shell() {
       <a href="#main" className="skip">
         Skip to content
       </a>
-      <a className="brand" href="/">
+      <Link className="brand" href="/">
         <i aria-hidden="true" />
         RafayShhh
-      </a>
+      </Link>
       <button
         className="menu"
         aria-label="Navigation"
@@ -50,3 +50,5 @@ export default function Shell() {
     </header>
   );
 }
+
+import Link from 'next/link'
