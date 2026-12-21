@@ -1,0 +1,53 @@
+{
+  "slug": "why-styled-text-copies",
+  "title": "Why a styled username survives a plain-text paste",
+  "summary": "A bold button can leave the letter A unchanged. A Unicode styling tool can replace it with 𝐀, which has its own number and survives many plain-text transfers.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Typography",
+  "product": "kreate-typography",
+  "diagram": [
+    "A U+0041",
+    "Style",
+    "𝐀 U+1D400"
+  ],
+  "alt": "A U+0041 → Style → 𝐀 U+1D400",
+  "table": [
+    [
+      "Operation",
+      "Stored text",
+      "Plain paste"
+    ],
+    [
+      "Bold formatting",
+      "A",
+      "A"
+    ],
+    [
+      "Unicode substitution",
+      "𝐀",
+      "𝐀 if preserved"
+    ],
+    [
+      "Image export",
+      "Pixels",
+      "No text selection"
+    ]
+  ],
+  "headings": [
+    "Try a two-letter name",
+    "Why a search can miss",
+    "Choose a format"
+  ],
+  "body": [
+    "Enter Ab in the web example. The bold pair is 𝐀𝐛. Its values are U+1D400 and U+1D41B. The second number belongs to a lowercase letter in its own range. Paste the result into a plain note and compare it with the original.",
+    "An exact string comparison treats the styled and ordinary versions as different sequences. Some services normalize compatible characters before matching. Others enforce a narrow alphabet or reject symbols in account handles. Check the saved result rather than trusting the editor preview.",
+    "Use actual formatting in documents where readers need search and editing. For short decorative labels, test both the styled and plain versions on the destination. The mathematical alphabet has semantic uses, so keep equations and identifiers in their intended characters."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/kreate-typography-showcase",
+    "https://www.unicode.org/charts/PDF/U1D400.pdf"
+  ]
+}
