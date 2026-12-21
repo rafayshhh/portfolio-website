@@ -1,0 +1,52 @@
+{
+  "slug": "lost-schematic-preview",
+  "title": "Where did my schematic preview go?",
+  "summary": "Return to the last place where the preview was visible. If it returns without touching a key, check preview distance before reloading the file.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-builder",
+  "diagram": [
+    "Walk back",
+    "Check G",
+    "All layers"
+  ],
+  "alt": "Walk back → Check G → All layers",
+  "table": [
+    [
+      "Symptom",
+      "First test"
+    ],
+    [
+      "Returns nearby",
+      "Preview distance"
+    ],
+    [
+      "Outline only",
+      "G visibility"
+    ],
+    [
+      "One floor visible",
+      "M layer mode"
+    ],
+    [
+      "Wrong building",
+      "V file selection"
+    ]
+  ],
+  "headings": [
+    "Keep the location fixed",
+    "Remove the layer filter",
+    "Recover the active file"
+  ],
+  "body": [
+    "Stand near the intended build and press G once. Wait for the preview to change. B controls the bounding box separately, so the presence of an outline alone cannot tell you whether ghost blocks are enabled.",
+    "Cycle M until all layers are visible. A single empty slice can look exactly like a missing model. Use the brackets to move to a known occupied floor, then switch back to Single to verify it.",
+    "Use V to confirm you selected the right schematic in this profile. Check the vertical placement if the entire structure may be underground. Run /shhhbuilder tutorial for the in-game walkthrough. Change one setting at a time so the next disappearance is easier to explain."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/shhh-builder"
+  ]
+}
