@@ -31,7 +31,7 @@ export default function Shell() {
         {["Work", "Blog", "About", "Contact"].map((x) => (
           <a key={x} href={"/" + x.toLowerCase()}>
             {x}
-            {x === "Contact" ? " ↗" : ""}
+            {x === "Contact" ? <ArrowUpRight size={17} style={{display:"inline"}}/> : null}
           </a>
         ))}
       </nav>
@@ -52,3 +52,4 @@ export default function Shell() {
 }
 
 import Link from 'next/link'
+import {ArrowUpRight} from "lucide-react"

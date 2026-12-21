@@ -106,7 +106,7 @@ export default function Key({ compact = false }: { compact?: boolean }) {
           <span className="desktop">{lit ? "Dim mine" : "Press B"}</span>
           <span className="touch">{lit ? "Dim mine" : "Tap to light up"}</span>
         </button>
-        <Link href="/work">View work ↗</Link>
+        <Link href="/work">View work <ArrowUpRight size={18} style={{display:"inline"}}/></Link>
         <a className="find" href={full + "#builds"}>
           Find my build →
         </a>
@@ -116,3 +116,4 @@ export default function Key({ compact = false }: { compact?: boolean }) {
 }
 
 import Link from "next/link";
+import {ArrowUpRight} from "lucide-react"
