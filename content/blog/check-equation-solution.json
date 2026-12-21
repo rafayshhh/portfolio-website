@@ -1,0 +1,50 @@
+{
+  "slug": "check-equation-solution",
+  "title": "How substitution catches an invalid solver result",
+  "summary": "Check candidates in the original equation. Squaring both sides of √(x + 2) = x gives two candidates, but only one survives the sign check.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Math",
+  "product": "calculator-150-tools",
+  "diagram": [
+    "Square",
+    "−1 or 2",
+    "Keep 2"
+  ],
+  "alt": "Square → −1 or 2 → Keep 2",
+  "table": [
+    [
+      "Candidate",
+      "Left side",
+      "Right side",
+      "Verdict"
+    ],
+    [
+      "−1",
+      "1",
+      "−1",
+      "Reject"
+    ],
+    [
+      "2",
+      "2",
+      "2",
+      "Keep"
+    ]
+  ],
+  "headings": [
+    "Write the restriction first",
+    "Solve the transformed equation",
+    "Use the calculator as a check"
+  ],
+  "body": [
+    "The expression under the square root requires x + 2 to be nonnegative. There is a second restriction. The principal square root cannot be negative, so the right side x must also be at least zero.",
+    "Squaring gives x + 2 = x². Move everything to one side and factor x² − x − 2 into (x − 2)(x + 1). The resulting values are 2 and −1. Both solve this quadratic because squaring erased the sign difference.",
+    "Enter √(−1 + 2) on its own. It returns 1, which differs from −1. Then evaluate √(2 + 2) and compare with 2. Save only the second candidate. Testing the squared equation again would miss the error."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/kreatecalc"
+  ]
+}
