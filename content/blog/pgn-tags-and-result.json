@@ -1,0 +1,53 @@
+{
+  "slug": "pgn-tags-and-result",
+  "title": "How to read PGN headers, move numbers and the result",
+  "summary": "Read the Result tag and the last movetext token together. In this four-ply example both say 0-1, meaning Black won. The # on the final move tells you how.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Chess",
+  "product": "64trace",
+  "diagram": [
+    "Result 0-1",
+    "Qh4#",
+    "0-1"
+  ],
+  "alt": "Result 0-1 → Qh4# → 0-1",
+  "table": [
+    [
+      "Field",
+      "Meaning"
+    ],
+    [
+      "Event",
+      "Name of the event"
+    ],
+    [
+      "White and Black",
+      "Players in color order"
+    ],
+    [
+      "Result",
+      "Outcome from White’s perspective"
+    ],
+    [
+      "1. and 2.",
+      "Full move numbers"
+    ]
+  ],
+  "headings": [
+    "Start with the seven tags",
+    "Read one pair at a time",
+    "Check an import"
+  ],
+  "body": [
+    "A conventional PGN begins with Event, Site, Date, Round, White, Black and Result. The downloadable example uses demonstration labels and question marks for missing information. A blank line separates the headers from the moves.",
+    "In 1. f3 e5 the first move belongs to White and the second to Black. The number advances only after both sides move. In 2. g4 Qh4# the Q identifies a queen and h4 is the destination. A note enclosed in braces is a comment, so leave it out when counting moves.",
+    "The sample should load at the normal starting position, contain four half-moves and finish in checkmate. If an importer shows an unfinished game, inspect the trailing token. An asterisk represents an unresolved or unknown result, even if the board itself looks decisive."
+  ],
+  "related": [],
+  "evidence": [
+    "https://www.saremba.de/chessgml/standards/pgn/pgn-complete.htm",
+    "https://github.com/jhlywa/chess.js"
+  ]
+}
