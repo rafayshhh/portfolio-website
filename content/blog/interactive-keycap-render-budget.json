@@ -1,0 +1,54 @@
+{
+  "slug": "interactive-keycap-render-budget",
+  "title": "What does a glass keycap cost to render on the web?",
+  "summary": "The initial mine image costs between 76,152 and 87,584 bytes in this build. The live model has a separate cost. Measuring only a model file would miss the JavaScript renderer and the work of drawing transparent glass.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Engineering",
+  "product": "portfolio-website",
+  "diagram": [
+    "WebP",
+    "3D on demand",
+    "Rest"
+  ],
+  "alt": "WebP → 3D on demand → Rest",
+  "table": [
+    [
+      "Theme and state",
+      "1100 px WebP bytes"
+    ],
+    [
+      "Dark, dim",
+      "76152"
+    ],
+    [
+      "Dark, lit",
+      "83850"
+    ],
+    [
+      "Light, dim",
+      "82944"
+    ],
+    [
+      "Light, lit",
+      "87584"
+    ]
+  ],
+  "headings": [
+    "Separate the states",
+    "Build the tunnel once",
+    "Test the cheaper path"
+  ],
+  "body": [
+    "The page theme determines the surface and metal finish. The B switch controls the light inside the cave. Baking one image per theme would couple those choices. Instead, a two-digit filename records both. The first digit is one for dark mode and the second is one when the tunnel is lit.\nThese byte counts come from the four exported files on disk, rendered with headless Chromium and software WebGL at 1,100 pixels square. They measure compressed image files before HTTP headers. Adding all four gives 330,530 bytes, but a visitor starting in dark mode with the light off should initially request only mine-10.webp.",
+    "The scene starts with a stepped arrangement of stone. It groups repeated stones by material and writes their transforms into instanced meshes. The track, braces and lantern remain separate. During a press, the moving group travels down while the steel base stays still. An additional point light reveals the tunnel instead of brightening the whole page.",
+    "Enable reduced motion, reload the homepage and focus the key. Press B twice. The view should change and return without a WebGL animation. Then restore motion, reload and compare the camera framing at the handoff. Watch the network panel for the renderer chunk as well as the selected poster. A small image does not establish smooth frame times on a real phone."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/portfolio-website",
+    "https://github.com/rafayshhh/portfolio-website/blob/9274c6bec5de374fffc64dc2752e31dcfc56e63d/src/studio/mine.mjs",
+    "https://threejs.org/docs/#api/en/objects/InstancedMesh"
+  ]
+}
