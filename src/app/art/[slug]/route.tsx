@@ -43,3 +43,8 @@ export async function GET(_:Request,{params}:{params:Promise<{slug:string}>}){
  <Plate kind={kind} color={color} slug={slug}/></div>
  <div style={{display:'flex',alignItems:'center'}}>{labels.map((v,i)=><div key={i} style={{display:'flex',alignItems:'center'}}>{i>0&&<div style={{display:'flex',fontSize:34,padding:'0 12px'}}>→</div>}<div style={{display:'flex',background:i===labels.length-1?color:'#303030',color:i===labels.length-1?'#151515':'white',padding:'19px 24px',fontSize:27,borderRadius:14}}>{v}</div></div>)}</div></div>,{width:1200,height:630,headers:{'Cache-Control':'public, s-maxage=86400, stale-while-revalidate=604800'}})
 }
+export const dynamic='force-static'
+export const dynamicParams=false
+export function generateStaticParams(){
+ return [...posts,...work].map(({slug})=>({slug}))
+}
