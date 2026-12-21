@@ -1,0 +1,48 @@
+{
+  "slug": "scoreboard-health-difference",
+  "title": "Why doesn’t the health overlay match the scoreboard?",
+  "summary": "First establish what the scoreboard measures. A number beside a player’s name can represent a server-defined objective, and the client overlay can only display information it receives.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-player-health-indicators",
+  "diagram": [
+    "Same player",
+    "Same instant",
+    "Same units"
+  ],
+  "alt": "Same player → Same instant → Same units",
+  "table": [
+    [
+      "Reading",
+      "Possible interpretation"
+    ],
+    [
+      "8 hearts",
+      "16 health points"
+    ],
+    [
+      "16 points",
+      "Same ordinary health"
+    ],
+    [
+      "20 combined",
+      "16 health plus 4 absorption"
+    ]
+  ],
+  "headings": [
+    "Normalize the units",
+    "Remove timing as a variable",
+    "Recognize the limit"
+  ],
+  "body": [
+    "Suppose the overlay shows eight full ordinary hearts and the sidebar reads 16. If the sidebar uses HP, those values agree. Count gold separately. A value of 20 could include four absorption points, but only the server’s objective definition can confirm that.",
+    "Use a quiet, permitted test world. Compare the same player after damage and regeneration have stopped. Write down the objective title, visible heart count, gold hearts and numeric reading together. Repeat after the display has settled.",
+    "A server can hide or substitute player health. Moving the overlay above the name or changing presets cannot recover withheld data. If values agree locally and diverge on one server, ask what that objective reports before filing a rendering bug."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/customizable-player-health-indicator"
+  ]
+}
