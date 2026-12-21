@@ -1,0 +1,52 @@
+{
+  "slug": "gold-hearts-absorption",
+  "title": "What do gold hearts add to an HP reading?",
+  "summary": "Read current health and absorption separately. In a display using two HP per heart, 14 ordinary HP with four absorption points gives seven ordinary hearts plus two gold ones.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-player-health-indicators",
+  "diagram": [
+    "14 HP",
+    "4 absorption",
+    "9 hearts"
+  ],
+  "alt": "14 HP → 4 absorption → 9 hearts",
+  "table": [
+    [
+      "State",
+      "Ordinary",
+      "Gold"
+    ],
+    [
+      "Before bonus",
+      "7",
+      "0"
+    ],
+    [
+      "Bonus active",
+      "7",
+      "2"
+    ],
+    [
+      "After two bonus points spent",
+      "7",
+      "1"
+    ]
+  ],
+  "headings": [
+    "Work from the numbers",
+    "Compare two views",
+    "Check the last row"
+  ],
+  "body": [
+    "Start with a 20 HP maximum. Fourteen health leaves six ordinary points missing. Adding four absorption points gives an 18-point combined buffer in this example. Calling that 18 out of 20 would hide the fact that the ordinary health bar is still six points short.",
+    "In Player Health Indicators enable absorption and choose Lifesteal to see hearts with HP. In a permitted test world compare the display before and after a golden apple. Record regular health separately each time because healing during the comparison can also change it.",
+    "A wrapped display may put gold on the next line. Count the colors separately before converting back to points. With half-heart icons, count each half as one point. If no bonus is visible, check the setting and whether the server shares the value."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/customizable-player-health-indicator"
+  ]
+}
