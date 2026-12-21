@@ -1,0 +1,52 @@
+{
+  "slug": "roof-layer-views",
+  "title": "How to check a stepped roof one layer at a time",
+  "summary": "Look along the ridge in Single mode, then switch to Up To and inspect both eaves. An isolated row can be complete and still sit a block off center.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-builder",
+  "diagram": [
+    "Eaves",
+    "Shoulders",
+    "Ridge"
+  ],
+  "alt": "Eaves → Shoulders → Ridge",
+  "table": [
+    [
+      "Level",
+      "Rows of length 5",
+      "Blocks"
+    ],
+    [
+      "Bottom",
+      "2",
+      "10"
+    ],
+    [
+      "Middle",
+      "2",
+      "10"
+    ],
+    [
+      "Top",
+      "1",
+      "5"
+    ]
+  ],
+  "headings": [
+    "Lay out the footprint",
+    "Use the layer controls",
+    "Catch a shifted ridge"
+  ],
+  "body": [
+    "Take a five-wide, five-long roof. Number the columns 1 through 5 from left to right. The bottom edges occupy columns 1 and 5, the next pair 2 and 4, and the ridge column 3. Each strip runs five blocks from front to back.",
+    "Press M to cycle views. In the single-layer view use the brackets to reach the bottom row. Start at the rear corner, where a short strip can disappear behind the wall in the full preview. Count both strips before moving up.",
+    "At the top, count five blocks. In Up To mode you should see one step down on each side. If the ridge touches an outer strip on one side, check the column as well as the count. All layers together should contain 25 roof blocks for this example."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/shhh-builder"
+  ]
+}
