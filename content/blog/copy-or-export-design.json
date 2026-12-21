@@ -1,0 +1,53 @@
+{
+  "slug": "copy-or-export-design",
+  "title": "Should I copy styled text or export an image?",
+  "summary": "Copy a name when readers need to reuse it. Export an image when the spacing, background and layout are part of what you are sharing.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Typography",
+  "product": "kreate-typography",
+  "diagram": [
+    "Studio text",
+    "Canvas",
+    "Image"
+  ],
+  "alt": "Studio text → Canvas → Image",
+  "table": [
+    [
+      "Goal",
+      "Format",
+      "Verify"
+    ],
+    [
+      "Searchable title",
+      "Plain text",
+      "Search exact words"
+    ],
+    [
+      "Decorative name",
+      "Unicode",
+      "Reopen destination"
+    ],
+    [
+      "Fixed layout",
+      "Image",
+      "Preview actual crop"
+    ]
+  ],
+  "headings": [
+    "Run a side-by-side test",
+    "Inspect the image at its final size",
+    "Keep the words available"
+  ],
+  "body": [
+    "In Kreate Typography enter a short heading in Text Studio. Copy a style and paste it into a draft message. Then use the canvas to arrange the same heading on a background and share it as an image. Open both on a second screen.",
+    "The image keeps the drawn letters together. A receiving app can still resize or crop the frame. Leave breathing room around the first and last letter. Check the thumbnail before opening the full image. Export at the intended display size or larger to avoid enlarging a small raster.",
+    "If the artwork says “Practice at 6”, put that information in the caption or an appropriate text alternative. If the caption already says everything, avoid repeating it unnecessarily in the image description."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/kreate-typography-showcase",
+    "https://www.w3.org/WAI/tutorials/images/decision-tree/"
+  ]
+}
