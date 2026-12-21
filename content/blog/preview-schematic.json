@@ -1,0 +1,48 @@
+{
+  "slug": "preview-schematic",
+  "title": "How to line up a .litematic or .schem before building",
+  "summary": "Start with two landmarks, such as a doorway and a back corner. A single matching corner can hide a rotation error until you reach the opposite wall.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-builder",
+  "diagram": [
+    "File",
+    "V to select",
+    "Two anchors"
+  ],
+  "alt": "File → V to select → Two anchors",
+  "table": [
+    [
+      "Landmark",
+      "What it checks"
+    ],
+    [
+      "Door threshold",
+      "Height and origin"
+    ],
+    [
+      "Far right corner",
+      "Rotation"
+    ],
+    [
+      "Side window",
+      "Mirror direction"
+    ]
+  ],
+  "headings": [
+    "Load a small example",
+    "Align the entrance",
+    "Check the back wall"
+  ],
+  "body": [
+    "In your Fabric 26.3 profile, put the schematic in schematics. Builder uses Fabric API and Java 25 on that version. Open a test world and press V to choose the file. Use G if the preview is hidden.",
+    "Imagine a five-block wall with a door one block from the left. Use the arrows to move horizontally and Page Up or Page Down to seat the threshold on the ground. Count the wall from outside. If the door sits one block from the right, check Z for mirroring before translating again.",
+    "Walk to the second landmark. Use R if the long and short sides run in the wrong directions. Recheck the entrance after each change. When both markers agree, middle-click a ghost to select a matching hotbar item. You still place the block yourself."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/shhh-builder"
+  ]
+}
