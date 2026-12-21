@@ -1,0 +1,54 @@
+{
+  "slug": "check-bibtex-citation",
+  "title": "How to catch a broken citation before exporting BibTeX",
+  "summary": "Resolve the identifier first. A polished reference for Attention Is All You Need with the year 2019 or only one credited author needs a check against the original record.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Research",
+  "product": "blogforge-studio",
+  "diagram": [
+    "Identifier",
+    "Author list",
+    "Year"
+  ],
+  "alt": "Identifier → Author list → Year",
+  "table": [
+    [
+      "Field",
+      "Example error",
+      "Correction"
+    ],
+    [
+      "Year",
+      "2019",
+      "2017"
+    ],
+    [
+      "Identifier",
+      "1706.03726",
+      "1706.03762"
+    ],
+    [
+      "First author",
+      "Ashish",
+      "Vaswani, Ashish"
+    ]
+  ],
+  "headings": [
+    "Choose the version you cite",
+    "Inspect the export",
+    "Test the bibliography"
+  ],
+  "body": [
+    "Open the arXiv record and compare the title, first submission date and all eight authors. For the conference version use the proceedings record. A later revision timestamp and the original publication year answer different questions.",
+    "In BForge choose BibTeX. For the preprint, check for title = {Attention Is All You Need}, year = {2017} and eprint = {1706.03762}. Keep the author list in its original order, using the BibTeX word “and” between people. These fields are a repair example, not a complete entry.",
+    "Import into a temporary document and render one citation. A style may shorten the visible author list to “et al.” even when the underlying record is complete. Inspect the raw entry before editing names. Finally follow the rendered link back to the intended paper."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/bforge",
+    "https://arxiv.org/abs/1706.03762",
+    "https://dblp.org/rec/conf/nips/VaswaniSPUJGKP17.html"
+  ]
+}
