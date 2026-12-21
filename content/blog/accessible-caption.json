@@ -1,0 +1,53 @@
+{
+  "slug": "accessible-caption",
+  "title": "How to simplify a decorative caption without losing the point",
+  "summary": "Put the action, date and product name in ordinary text. Keep decoration outside the words someone needs to search or copy.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Typography",
+  "product": "kreate-typography",
+  "diagram": [
+    "Product",
+    "Action",
+    "One accent"
+  ],
+  "alt": "Product → Action → One accent",
+  "table": [
+    [
+      "Part",
+      "Before",
+      "After"
+    ],
+    [
+      "Heading",
+      "★ 𝐍𝐄𝐖 ★",
+      "New"
+    ],
+    [
+      "Product",
+      "𝐊𝐫𝐞𝐚𝐭𝐞",
+      "Kreate Typography"
+    ],
+    [
+      "Action",
+      "⇢ ⇢ ⇢",
+      "Try the web studio"
+    ]
+  ],
+  "headings": [
+    "Find the sentence underneath",
+    "Use a copyable version",
+    "Check the actual destination"
+  ],
+  "body": [
+    "Take a draft that reads “★ 𝐍𝐄𝐖 ★ 𝐊𝐫𝐞𝐚𝐭𝐞 ⇢ ⇢ ⇢”. It names neither the full app nor what the reader can do. Strip the ornaments, restore the full name and add a concrete task.",
+    "Kreate Typography ✦ Try the web studio and copy your first styled name.\nRead it without the star. The meaning survives. Next, copy the product name and search for the plain spelling. If selecting it also grabs a chain of symbols, move the ornament farther away or remove it.",
+    "Preview at a narrow width and increase the text size. If the action falls below a truncation point, put it first. Speech output varies across voices and apps. Test the version your audience uses and keep essential information in selectable text."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/kreate-typography-showcase",
+    "https://www.w3.org/WAI/tutorials/images/textual/"
+  ]
+}
