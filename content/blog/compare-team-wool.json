@@ -1,0 +1,48 @@
+{
+  "slug": "compare-team-wool",
+  "title": "How to compare team wool without changing the camera",
+  "summary": "Judge two details separately. Can you identify the team color at distance, and can you see the seam between two nearby blocks of the same color?",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Bedwars",
+  "product": "resource-packs",
+  "diagram": [
+    "Far color",
+    "Near seam",
+    "Placement face"
+  ],
+  "alt": "Far color → Near seam → Placement face",
+  "table": [
+    [
+      "View",
+      "Question"
+    ],
+    [
+      "Far bridge",
+      "Can I follow its direction?"
+    ],
+    [
+      "Near edge",
+      "Which block ends here?"
+    ],
+    [
+      "Mixed materials",
+      "Where does wool meet stone?"
+    ]
+  ],
+  "headings": [
+    "Use the matched panels",
+    "Cover the labels",
+    "Check another team locally"
+  ],
+  "body": [
+    "Open Wool and blocks beside Gameplay in the pack comparison. The artwork sheet gives a clear reference for red wool against end stone, planks and obsidian. The bridge shows how much detail survives when the top faces recede.",
+    "View the three panels at the same size. Cover the resolution captions and trace one edge from near to far. Mark where individual seams stop being obvious. Repeat with a different material boundary so a strong color difference does not disguise weak texture edges.",
+    "A red sample cannot settle every color pairing. Build two short lanes using colors you often confuse in a private world. Switch editions without moving, keep brightness fixed and check whether you can identify each lane from both ends."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/minecraft-resource-packs"
+  ]
+}
