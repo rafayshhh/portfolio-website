@@ -1,0 +1,49 @@
+{
+  "slug": "minecraft-fullbright-not-working",
+  "title": "Shhh Fullbright says ON but Minecraft is still dark",
+  "summary": "Turn off your shader pack for one comparison. Stand still in an unlit tunnel, face the same wall and press B twice. A change here tells you more than reinstalling the mod.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-brightness-toggle",
+  "diagram": [
+    "Shaders off",
+    "B twice",
+    "Compare wall"
+  ],
+  "alt": "Shaders off → B twice → Compare wall",
+  "table": [
+    [
+      "Observation",
+      "Next check"
+    ],
+    [
+      "Message but no change",
+      "Raise level to 100%"
+    ],
+    [
+      "Outline moves",
+      "Remap Builder"
+    ],
+    [
+      "No binding listed",
+      "Check launcher profile"
+    ]
+  ],
+  "headings": [
+    "Isolate the lighting change",
+    "If B changes the wrong thing",
+    "If Controls has no entry"
+  ],
+  "body": [
+    "Choose a wall well away from daylight. With Fullbright active, press the up arrow until you reach 100%. Each step adds ten percentage points. Switch it off and back on. If the difference appears now, restore the shader and repeat without moving.\nSome shader packs replace the lighting stage the mod adjusts. If restoring yours removes the difference, record its name and version. Changing loaders at the same time would make the result harder to interpret. A brighter picture alone says nothing about spawn safety.",
+    "Close chat first. In Options → Controls → Key Binds, search for brightness or fullbright. Shhh Builder also binds B and both vertical arrows. Give one mod three unused bindings, then test each separately. Forge and NeoForge users can try /shhh toggle to distinguish a shortcut problem from a rendering issue.",
+    "Check the game version and loader in the installation you launched. For 1.21.1 there are three different JARs. Fabric additionally needs matching Fabric API. Close the client, move older copies out of that profile’s mods folder and install only the matching build. If it still fails, include the exact filename, profile, loader and shader-off result in your report."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/shhh-brightness-toggle",
+    "https://github.com/rafayshhh/shhh-builder"
+  ]
+}
