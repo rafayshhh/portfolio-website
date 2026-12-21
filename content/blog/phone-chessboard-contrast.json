@@ -1,0 +1,49 @@
+{
+  "slug": "phone-chessboard-contrast",
+  "title": "How to check chessboard readability on a small phone",
+  "summary": "Test a dark piece on a dark square and a light piece on a light square at the smallest board size. A good-looking empty board can still lose the queen when a move is highlighted.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Chess",
+  "product": "64trace",
+  "diagram": [
+    "320 px",
+    "8 files",
+    "40 px each"
+  ],
+  "alt": "320 px → 8 files → 40 px each",
+  "table": [
+    [
+      "Board width",
+      "Square width"
+    ],
+    [
+      "256 px",
+      "32 px"
+    ],
+    [
+      "320 px",
+      "40 px"
+    ],
+    [
+      "400 px",
+      "50 px"
+    ]
+  ],
+  "headings": [
+    "Measure the board itself",
+    "Replay the same move twice",
+    "Check adjacent colors"
+  ],
+  "body": [
+    "Subtract page margins and panel padding from the viewport before dividing by eight. On a 320-pixel screen, 32 pixels on each side leave a 256-pixel board. Set the piece size against the resulting 32-pixel square.",
+    "Step to Qh4 in the example and change the page theme. Can you identify the queen, find the king and trace the threat through g3 and f2? Repeat without relying on the highlight color. A written move beside the board gives a second cue.",
+    "For meaningful non-text indicators, inspect contrast against adjacent colors using the WCAG guidance. Test both square colors and the last-move background. An outline or a distinct shape can preserve a boundary when a tint disappears."
+  ],
+  "related": [],
+  "evidence": [
+    "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+    "https://www.chess.com/terms/fools-mate"
+  ]
+}
