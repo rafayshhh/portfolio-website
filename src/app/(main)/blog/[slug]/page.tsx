@@ -1,3 +1,5 @@
+import {Figure} from '@/components/Figures'
+import '@/components/cases.css'
 import {notFound} from 'next/navigation'
 import {posts,related,destination,article,schema} from '@/lib/posts'
 import {origin,full} from '@/data/work'
@@ -23,6 +25,7 @@ export default async function Guide(props:Props){
  {p.body.map((text,i)=><section key={i}><h2 id={'section-'+i}>{p.headings[i]}</h2>{text.split('\n').map(line=><p key={line}>{line}</p>)}
  {i===0&&<div className="scroll"><table><thead><tr>{p.table[0].map(c=><th key={c}>{c}</th>)}</tr></thead><tbody>{p.table.slice(1).map(row=><tr key={row[0]}>{row.map((c,k)=><td key={k}>{c}</td>)}</tr>)}</tbody></table></div>}
  {i===1&&<p><a data-guide={p.slug} href={w.path+(w.path===full?'#builds':'')}>{w.path===full?'Find your Fullbright build':'Explore '+w.title} →</a></p>}</section>)}
+ <Figure product={w.id} slug={p.slug}/>
  {p.slug==='fullbright-launcher-profile'&&<Finder/>}
  <h2>Sources</h2><ul>{p.evidence.map(s=><li key={s}><a href={s}>{new URL(s).hostname} · {decodeURIComponent(new URL(s).pathname.split('/').filter(Boolean).slice(-2).join(' / '))}</a></li>)}</ul>
  <div className="controls"><Copy value={url}/></div>
