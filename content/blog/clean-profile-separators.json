@@ -1,0 +1,48 @@
+{
+  "slug": "clean-profile-separators",
+  "title": "How to choose separators for a short profile bio",
+  "summary": "Use a single separator between related roles and a line break before the action. Start by deleting anything that becomes meaningless when the bio wraps.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Typography",
+  "product": "kreate-typography",
+  "diagram": [
+    "Name",
+    "Roles",
+    "Action"
+  ],
+  "alt": "Name → Roles → Action",
+  "table": [
+    [
+      "Layout",
+      "Example"
+    ],
+    [
+      "Dense",
+      "★ Rafay ★ • Apps • Mods • ↓"
+    ],
+    [
+      "One line",
+      "Rafay · Apps and mods"
+    ],
+    [
+      "Two lines",
+      "Apps and mods / See my work"
+    ]
+  ],
+  "headings": [
+    "Reduce the punctuation",
+    "Make the last line useful",
+    "Check the saved profile"
+  ],
+  "body": [
+    "In the dense version the stars compete with the name, and a down arrow depends on where a link appears. Replace the middle list with a phrase. A copyable starting point is “Rafay · Apps and mods”. The middle dot separates identity from work.",
+    "If the platform preserves line breaks, put “See my work” above the actual link. If the field collapses whitespace, try “Apps and mods by Rafay”. Read it in one line before adding any symbol back.",
+    "Try the separator on a second device. If it turns into a blank or an empty box, use a plain hyphen. Keep the searchable name in regular letters. Test profile text and username fields separately because their character rules can differ."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/kreate-typography-showcase"
+  ]
+}
