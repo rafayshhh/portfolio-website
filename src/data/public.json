@@ -1,0 +1,1568 @@
+{
+ "index": [
+  {
+   "id": 1455748343,
+   "name": "shhh-brightness-toggle",
+   "url": "https://github.com/rafayshhh/shhh-brightness-toggle",
+   "description": "Shhh Fullbright Toggle — Toggle fullbright with B and adjust cave lighting in 10% steps on Fabric, Forge or NeoForge.",
+   "topics": [
+    "brightness",
+    "client-side",
+    "curseforge",
+    "fabric",
+    "forge",
+    "fullbright",
+    "keybinds",
+    "minecraft",
+    "minecraft-mod",
+    "modmenu",
+    "neoforge"
+   ],
+   "languages": [
+    "Java"
+   ],
+   "stars": 4,
+   "forks": 0,
+   "license": "MIT",
+   "archived": false,
+   "fork": false,
+   "activity": "2026-12-19T10:16:23Z",
+   "releases": [
+    {
+     "tag": "v1.0.1+mc1.20.6",
+     "date": "2026-12-18T09:13:40Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.1+mc1.20.6.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.1%2Bmc1.20.6/shhh-brightness-toggle-1.0.1%2Bmc1.20.6.jar",
+       "downloads": 2,
+       "digest": "sha256:538a515d183c3baca7508efb8e39f8fb10336d113cb32304c88386460ce95f9d"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.1+mc1.19.2-forge",
+     "date": "2026-12-18T09:24:13Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.1+mc1.19.2-forge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.1%2Bmc1.19.2-forge/shhh-brightness-toggle-1.0.1%2Bmc1.19.2-forge.jar",
+       "downloads": 2,
+       "digest": "sha256:658272162f83bd4ab45a8372682915ec3f65353deeeec6665db335adfab4bc80"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.7.10-forge",
+     "date": "2026-12-18T06:28:52Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.7.10-forge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.7.10-forge/shhh-brightness-toggle-1.0.0%2Bmc1.7.10-forge.jar",
+       "downloads": 3,
+       "digest": "sha256:8f9d79f99c40c66150b273595911771d585bf1d0eef504bedc3aa9ec3d18b118"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.9",
+     "date": "2026-12-18T08:54:26Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.9.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.9/shhh-brightness-toggle-1.0.0%2Bmc1.21.9.jar",
+       "downloads": 2,
+       "digest": "sha256:d7a4ff57d2e86d7ca0c5a39215002841fe6a9b7d593418226946cab1076cd914"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.7",
+     "date": "2026-12-18T08:43:37Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.7.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.7/shhh-brightness-toggle-1.0.0%2Bmc1.21.7.jar",
+       "downloads": 2,
+       "digest": "sha256:a890af79112a2a0a75c209f88875bfb405f3037d6a5c04426d9dd6556b42822a"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.6",
+     "date": "2026-12-18T08:33:50Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.6.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.6/shhh-brightness-toggle-1.0.0%2Bmc1.21.6.jar",
+       "downloads": 2,
+       "digest": "sha256:c7c02c83b72a239a7e3e34899598594c2d6c47bb7ed5d0f8b618c4d3d864dd14"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.18.2-forge",
+     "date": "2026-12-18T07:06:50Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.18.2-forge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.18.2-forge/shhh-brightness-toggle-1.0.0%2Bmc1.18.2-forge.jar",
+       "downloads": 2,
+       "digest": "sha256:ae7d91b1a43bd2905ca9860a9dc7ebf7bd52773a8d4f47498c41f15ccb3f9486"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.16.5-forge",
+     "date": "2026-12-18T07:12:57Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.16.5-forge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.16.5-forge/shhh-brightness-toggle-1.0.0%2Bmc1.16.5-forge.jar",
+       "downloads": 2,
+       "digest": "sha256:dc47cf1be47088ed82a530f452e04fd0ef5a1d51148dea0190510c89a75364de"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.15.2",
+     "date": "2026-12-18T05:18:44Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.15.2.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.15.2/shhh-brightness-toggle-1.0.0%2Bmc1.15.2.jar",
+       "downloads": 3,
+       "digest": "sha256:f72be01464462c8fe6bf45ce5fdab5846fc8a935f381730bb4fa454f7bb23f14"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.14.4",
+     "date": "2026-12-18T06:50:51Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.14.4.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.14.4/shhh-brightness-toggle-1.0.0%2Bmc1.14.4.jar",
+       "downloads": 2,
+       "digest": "sha256:0ea4127e3e745aeec1d05e829a26a4416fb9bd40ee21ef676b164aaaa9f59f4f"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.19.3",
+     "date": "2026-12-16T06:58:25Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.19.3.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.19.3/shhh-brightness-toggle-1.0.0%2Bmc1.19.3.jar",
+       "downloads": 3,
+       "digest": "sha256:337dc8c818e1678596a702252a1fba9853f59d8474f2b370ec07439d63b29e92"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.17.1",
+     "date": "2026-12-16T07:36:26Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.17.1.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.17.1/shhh-brightness-toggle-1.0.0%2Bmc1.17.1.jar",
+       "downloads": 3,
+       "digest": "sha256:cb06e10143ebd488371e66251afcfa58fa15d2c6be551f555e9bd3271e8e6422"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.8-neoforge",
+     "date": "2026-12-15T03:10:05Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.8-neoforge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.8-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.21.8-neoforge.jar",
+       "downloads": 4,
+       "digest": "sha256:edc73e0f0e3aecaf23dce2012648ed86aeeb68db27cbe5b1935243ecb3c17cfb"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.5-neoforge",
+     "date": "2026-12-15T02:37:12Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.5-neoforge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.5-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.21.5-neoforge.jar",
+       "downloads": 4,
+       "digest": "sha256:1ba3327b72ab40f55d5f638ab0872d36ac25d5ce24023dd57866fd553df6ca60"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.4-neoforge",
+     "date": "2026-12-15T01:54:23Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.4-neoforge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.4-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.21.4-neoforge.jar",
+       "downloads": 4,
+       "digest": "sha256:38278ceabc51d51f02cd25887239f03bf5e0adb7d7b7142c861565f6984ea30e"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.11-neoforge",
+     "date": "2026-12-15T04:23:50Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.11-neoforge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.11-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.21.11-neoforge.jar",
+       "downloads": 3,
+       "digest": "sha256:3a5654ba84a94d1014f4107546180b93e94e6a7d08cf74ba5909b137a4e35936"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.10-neoforge",
+     "date": "2026-12-15T03:46:59Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.10-neoforge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.10-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.21.10-neoforge.jar",
+       "downloads": 3,
+       "digest": "sha256:40ed6c0d4870f011603b002a87c5677676afb202658b6fe3aac017bfbb03866c"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.1-forge",
+     "date": "2026-12-15T06:08:59Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.1-forge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.1-forge/shhh-brightness-toggle-1.0.0%2Bmc1.21.1-forge.jar",
+       "downloads": 3,
+       "digest": "sha256:84916511e59bf6fb1e48de5bc43e997778b25602a45b6104b3f5c3425640353e"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.20.6-neoforge",
+     "date": "2026-12-15T07:35:18Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.20.6-neoforge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.6-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.20.6-neoforge.jar",
+       "downloads": 3,
+       "digest": "sha256:f3de582951b408f53e2db1945e8b1e93802262d9aad99009819f5bf50ec0ae49"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.20.4-neoforge",
+     "date": "2026-12-15T09:07:47Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.20.4-neoforge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.4-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.20.4-neoforge.jar",
+       "downloads": 3,
+       "digest": "sha256:fc94620b66537db7873d9e321e9f1715a0b0f20a452ffaf785c29911cd1290dc"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.20.4-forge",
+     "date": "2026-12-15T06:59:03Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.20.4-forge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.4-forge/shhh-brightness-toggle-1.0.0%2Bmc1.20.4-forge.jar",
+       "downloads": 3,
+       "digest": "sha256:df7448fa4729e83e4e4042550e6457769258185de8b4bfa0ea56b72d49b02cca"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc26.4-neoforge",
+     "date": "2026-12-14T13:57:46Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc26.4-neoforge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.4-neoforge/shhh-brightness-toggle-1.0.0%2Bmc26.4-neoforge.jar",
+       "downloads": 4,
+       "digest": "sha256:1604ac2e550638503ba66a56e60d8edf74de7e3b626529723442e770496cb09b"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc26.2-neoforge",
+     "date": "2026-12-14T13:04:19Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc26.2-neoforge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.2-neoforge/shhh-brightness-toggle-1.0.0%2Bmc26.2-neoforge.jar",
+       "downloads": 4,
+       "digest": "sha256:eed0848e4174228149cc5d2eec589f88f4f6f20230896aa9fd5b10c3518093f2"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc26.1.2-neoforge",
+     "date": "2026-12-14T13:29:45Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc26.1.2-neoforge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.1.2-neoforge/shhh-brightness-toggle-1.0.0%2Bmc26.1.2-neoforge.jar",
+       "downloads": 4,
+       "digest": "sha256:fafcf676efeb4ef637d8b65488ceaef47587ae4dde2687acd1c621d6e8ae6d57"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.19.4-forge",
+     "date": "2026-12-14T12:38:22Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.19.4-forge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.19.4-forge/shhh-brightness-toggle-1.0.0%2Bmc1.19.4-forge.jar",
+       "downloads": 3,
+       "digest": "sha256:a89f1b60187de02cfb61d3d25ba62f210d1cfc2e5ab03a49bf6c552450dbc8ba"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.1+mc1.21.10",
+     "date": "2026-12-13T13:58:40Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.1+mc1.21.10.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.1%2Bmc1.21.10/shhh-brightness-toggle-1.0.1%2Bmc1.21.10.jar",
+       "downloads": 3,
+       "digest": "sha256:0b22e543c16191ef5cad82fd6ae75a764b0d966ea263a5acc6d19fe5995a69bc"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc26.4",
+     "date": "2026-12-10T07:12:58Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc26.4.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.4/shhh-brightness-toggle-1.0.0%2Bmc26.4.jar",
+       "downloads": 3,
+       "digest": "sha256:6df72aa5434f6d120f5d12d7c262da2ca40de5a16f2e00774ed06aa7408495c2"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc26.3-neoforge",
+     "date": "2026-11-29T18:19:11Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc26.3-neoforge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.3-neoforge/shhh-brightness-toggle-1.0.0%2Bmc26.3-neoforge.jar",
+       "downloads": 3,
+       "digest": "sha256:0c276c177ab378659471d19454c1f0913e4da74f0037259345859b71151ff0ed"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc26.1",
+     "date": "2026-11-29T17:04:37Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc26.1.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.1/shhh-brightness-toggle-1.0.0%2Bmc26.1.jar",
+       "downloads": 2,
+       "digest": "sha256:a40b0caf9f56b7789cc28df49484c2fd4e836aae3543ab788915984340a6ee76"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.8",
+     "date": "2026-11-29T17:26:19Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.8.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.8/shhh-brightness-toggle-1.0.0%2Bmc1.21.8.jar",
+       "downloads": 2,
+       "digest": "sha256:ba92b85f7640142d95ec0a8670efa4ca3f224ae50aa59fbc837111b39471e5df"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.5",
+     "date": "2026-11-29T17:16:16Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.5.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.5/shhh-brightness-toggle-1.0.0%2Bmc1.21.5.jar",
+       "downloads": 2,
+       "digest": "sha256:44449bd388ab73de9a215103d8e427be501ba6a89497bc409c9f378be92426a6"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.4",
+     "date": "2026-11-29T15:47:02Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.4.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.4/shhh-brightness-toggle-1.0.0%2Bmc1.21.4.jar",
+       "downloads": 2,
+       "digest": "sha256:cdf96cbe8ad4c20cb01070eac8efff44b3aadd10e26356671c93f99447770826"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.11",
+     "date": "2026-11-29T17:03:24Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.11.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.11/shhh-brightness-toggle-1.0.0%2Bmc1.21.11.jar",
+       "downloads": 2,
+       "digest": "sha256:61d1a12c0e6b260c122fc776e5fb2be231fbe94eb4c94c8d0999e15bdee81900"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.10",
+     "date": "2026-11-29T17:36:53Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.10.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.10/shhh-brightness-toggle-1.0.0%2Bmc1.21.10.jar",
+       "downloads": 2,
+       "digest": "sha256:8b8927abc602b056dd3571a7bf4997b45d6413ec7efa534e83a059ac240b35e9"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.1-neoforge",
+     "date": "2026-11-29T18:07:23Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.1-neoforge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.1-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.21.1-neoforge.jar",
+       "downloads": 3,
+       "digest": "sha256:96310be630c3a3300f8b54afe5d4e84671a4c92d79df1aea09f7a6b37c9a0ea2"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.20.6",
+     "date": "2026-11-29T17:43:38Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.20.6.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.6/shhh-brightness-toggle-1.0.0%2Bmc1.20.6.jar",
+       "downloads": 2,
+       "digest": "sha256:97c22399eb1dac9b4289e9e0e09c28e1b7487b689515ba25eadfb14ba369e024"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.19.2-forge",
+     "date": "2026-11-29T18:34:10Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.19.2-forge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.19.2-forge/shhh-brightness-toggle-1.0.0%2Bmc1.19.2-forge.jar",
+       "downloads": 2,
+       "digest": "sha256:b54d82ac42a751fe9d57c598e27e489c9b4a0c8a1938b18db58e8cd0a85b62fa"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.1",
+     "date": "2026-11-26T07:37:31Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.1.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.1/shhh-brightness-toggle-1.0.0%2Bmc1.21.1.jar",
+       "downloads": 3,
+       "digest": "sha256:0e2389a280257d06c207baf0ca85127250966d0ec941c785e932749b052a297e"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.21.0",
+     "date": "2026-11-26T09:26:04Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.21.0.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.0/shhh-brightness-toggle-1.0.0%2Bmc1.21.0.jar",
+       "downloads": 2,
+       "digest": "sha256:9b71a07d36b3161cc8fac495160fecd260e08f137fc2dde03d0ce052cf33f4b0"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.20.1-forge",
+     "date": "2026-11-26T17:35:19Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.20.1-forge.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.1-forge/shhh-brightness-toggle-1.0.0%2Bmc1.20.1-forge.jar",
+       "downloads": 2,
+       "digest": "sha256:dd4d063292ba25cf2f15a3a8f7ef35fafb2e1e44a863e1d8e87ff3afe8adc1b2"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.18.2",
+     "date": "2026-11-26T08:15:52Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.18.2.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.18.2/shhh-brightness-toggle-1.0.0%2Bmc1.18.2.jar",
+       "downloads": 2,
+       "digest": "sha256:664248942dc9693195fe66466f18926b02b05f60ed63f00db3d931475ee457e7"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.16.5",
+     "date": "2026-11-26T13:47:00Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.16.5.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.16.5/shhh-brightness-toggle-1.0.0%2Bmc1.16.5.jar",
+       "downloads": 2,
+       "digest": "sha256:d6f651773301bf6fe942aef18746b62ad325b16d952729ef6d5582d6199e2faf"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.12.2",
+     "date": "2026-11-26T14:34:30Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.12.2.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.12.2/shhh-brightness-toggle-1.0.0%2Bmc1.12.2.jar",
+       "downloads": 2,
+       "digest": "sha256:98c16bff21ca6214fd71b3393eff3aae98d473c54a5da269366496bff84c501f"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.20.4",
+     "date": "2026-11-25T13:46:54Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.20.4.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.4/shhh-brightness-toggle-1.0.0%2Bmc1.20.4.jar",
+       "downloads": 3,
+       "digest": "sha256:15a98726e6ba9200d3fc61ab4fef0743bddfe479ed1240e96a32dd03aba935d6"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.20.2",
+     "date": "2026-11-25T15:21:06Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.20.2.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.2/shhh-brightness-toggle-1.0.0%2Bmc1.20.2.jar",
+       "downloads": 2,
+       "digest": "sha256:935bd081bd810e79f86206b70857ea9f622f1e08351023bb0c714c7ea52d568b"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.19.4",
+     "date": "2026-11-25T14:13:47Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.19.4.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.19.4/shhh-brightness-toggle-1.0.0%2Bmc1.19.4.jar",
+       "downloads": 2,
+       "digest": "sha256:bd34c6c0957e0b4f56c6510b7f292e3ec7b7e8b84855489ada8531b3c36a35f1"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.19.2",
+     "date": "2026-11-25T14:44:37Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.19.2.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.19.2/shhh-brightness-toggle-1.0.0%2Bmc1.19.2.jar",
+       "downloads": 2,
+       "digest": "sha256:f47c5c2cc81fa7507158b83cce56355a3453ed32d7a46c6ee264ac96a06e4b25"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.8.9",
+     "date": "2026-11-18T12:27:59Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.8.9.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.8.9/shhh-brightness-toggle-1.0.0%2Bmc1.8.9.jar",
+       "downloads": 4,
+       "digest": "sha256:2184dbf9a41c0e521e900aa2f7323800eb8d50ef40b2d2a66e1e48c6986c86c4"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc1.20.1",
+     "date": "2026-11-15T17:15:53Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc1.20.1.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.1/shhh-brightness-toggle-1.0.0%2Bmc1.20.1.jar",
+       "downloads": 3,
+       "digest": "sha256:373518a34ec58377a692bee5db2c3fb39900a0bbbad5bf8da19b3cb735c0ef52"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc26.2",
+     "date": "2026-11-14T14:12:42Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc26.2.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.2/shhh-brightness-toggle-1.0.0%2Bmc26.2.jar",
+       "downloads": 3,
+       "digest": "sha256:c8f0fe1b1dfb2d748dbda1ed9284daa882091260ab507547ad07b757ce71a384"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc26.1.2",
+     "date": "2026-11-14T14:53:35Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc26.1.2.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.1.2/shhh-brightness-toggle-1.0.0%2Bmc26.1.2.jar",
+       "downloads": 3,
+       "digest": "sha256:53f865f7c072a8b189b15e18a071945ceaf5b59c34102fad880b080b5c82eeb5"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0+mc26.1.1",
+     "date": "2026-11-14T18:19:38Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc26.1.1.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.1.1/shhh-brightness-toggle-1.0.0%2Bmc26.1.1.jar",
+       "downloads": 3,
+       "digest": "sha256:166ebc1295c0215af533a4dfb677b2892ffd7140a81ddafe77b28b7d216b971b"
+      }
+     ]
+    },
+    {
+     "tag": "v1.0.0",
+     "date": "2026-11-14T14:08:03Z",
+     "assets": [
+      {
+       "file": "shhh-brightness-toggle-1.0.0+mc26.3.jar",
+       "url": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0/shhh-brightness-toggle-1.0.0%2Bmc26.3.jar",
+       "downloads": 2,
+       "digest": "sha256:6dad342ce6c8b0ddea44fe66600d9ed2e5b4e73a3cb2653678522839d6a77812"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1462822141,
+   "name": "shhh-builder",
+   "url": "https://github.com/rafayshhh/shhh-builder",
+   "description": "Shhh Builder – Easy Schematics — Preview .litematic and .schem builds layer by layer and count materials in your inventory and shulker boxes.",
+   "topics": [
+    "client-side",
+    "curseforge",
+    "fabric",
+    "ghost-blocks",
+    "litematic",
+    "materials-tracker",
+    "minecraft",
+    "minecraft-mod",
+    "modmenu",
+    "schem",
+    "schematic"
+   ],
+   "languages": [
+    "Java"
+   ],
+   "stars": 4,
+   "forks": 0,
+   "license": "MIT",
+   "archived": false,
+   "fork": false,
+   "activity": "2026-12-19T10:11:24Z",
+   "releases": [
+    {
+     "tag": "v1.0.0",
+     "date": "2026-11-18T13:27:57Z",
+     "assets": [
+      {
+       "file": "shhh-builder-1.0.0.jar",
+       "url": "https://github.com/rafayshhh/shhh-builder/releases/download/v1.0.0/shhh-builder-1.0.0.jar",
+       "downloads": 13,
+       "digest": "sha256:6ccc223528df5cc025a22dbee9bda2ccfb6a7e64353cb6f63ece0cb8160d5dcd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1462993591,
+   "name": "portfolio-website",
+   "url": "https://github.com/rafayshhh/portfolio-website",
+   "description": "Bespoke portfolio of RafayShhh",
+   "topics": [
+    "android",
+    "dark-mode",
+    "developer-portfolio",
+    "flutter",
+    "kreatekode",
+    "minecraft",
+    "minecraft-mods",
+    "nextjs",
+    "portfolio",
+    "pwa",
+    "react",
+    "resend",
+    "tailwindcss",
+    "threejs",
+    "typescript",
+    "webgl"
+   ],
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript",
+    "HTML"
+   ],
+   "stars": 4,
+   "forks": 0,
+   "license": null,
+   "archived": false,
+   "fork": false,
+   "activity": "2026-12-21T09:38:40Z",
+   "releases": [
+    {
+     "tag": "v1.0.0",
+     "date": "2026-11-25T10:04:58Z",
+     "assets": []
+    }
+   ]
+  },
+  {
+   "id": 1463333630,
+   "name": "bforge",
+   "url": "https://github.com/rafayshhh/bforge",
+   "description": "Desktop publishing python application with AI integration for managing editorial style guides, research and project-based article generation which doesn't look like AI slop",
+   "topics": [
+    "ai-writing",
+    "anti-slop",
+    "article-writer",
+    "blog-generator",
+    "content-creation",
+    "desktop-app",
+    "editorial-studio",
+    "gemini",
+    "gemini-3-flash",
+    "gemini-4",
+    "google-gemini",
+    "local-first",
+    "markdown-editor",
+    "nextjs",
+    "pyside6",
+    "python",
+    "qt6",
+    "seo"
+   ],
+   "languages": [
+    "Python",
+    "Batchfile",
+    "Shell",
+    "PowerShell"
+   ],
+   "stars": 4,
+   "forks": 0,
+   "license": "MIT",
+   "archived": false,
+   "fork": false,
+   "activity": "2026-12-15T18:35:03Z",
+   "releases": []
+  },
+  {
+   "id": 1463336611,
+   "name": "kreatecalc",
+   "url": "https://github.com/rafayshhh/kreatecalc",
+   "description": "KreateCalc+ — More than a calculator. Free, ad-free, offline-first mathematical workspace by KreateKode.",
+   "topics": [
+    "android",
+    "calculator",
+    "chemistry-calculator",
+    "dark-mode",
+    "dart",
+    "developer-tools",
+    "equation-solver",
+    "finance-calculator",
+    "flutter",
+    "flutter-app",
+    "graphing-calculator",
+    "kreatekode",
+    "material-design",
+    "math",
+    "math-tools",
+    "mathematics",
+    "open-source",
+    "physics-calculator",
+    "scientific-calculator",
+    "unit-converter"
+   ],
+   "languages": [
+    "Dart",
+    "Python",
+    "HTML",
+    "CMake",
+    "Java",
+    "Objective-C",
+    "C",
+    "Swift",
+    "C++",
+    "Kotlin"
+   ],
+   "stars": 4,
+   "forks": 0,
+   "license": "MIT",
+   "archived": false,
+   "fork": false,
+   "activity": "2026-12-15T18:34:18Z",
+   "releases": [
+    {
+     "tag": "v1.0.0",
+     "date": "2026-11-23T09:37:42Z",
+     "assets": [
+      {
+       "file": "Calculator-v1.0.0.apk",
+       "url": "https://github.com/rafayshhh/kreatecalc/releases/download/v1.0.0/Calculator-v1.0.0.apk",
+       "downloads": 6,
+       "digest": "sha256:39569b2924f60599d1f3a10fc32b70fa2a91a3ca8aae3af3d39edbc96e13c0d7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1463350230,
+   "name": "rafayshhh",
+   "url": "https://github.com/rafayshhh/rafayshhh",
+   "description": "My developer profile: projects, experiments, and things I'm building.",
+   "topics": [],
+   "languages": [],
+   "stars": 4,
+   "forks": 0,
+   "license": null,
+   "archived": false,
+   "fork": false,
+   "activity": "2026-12-15T18:34:51Z",
+   "releases": []
+  },
+  {
+   "id": 1463377643,
+   "name": "shhh-printer",
+   "url": "https://github.com/rafayshhh/shhh-printer",
+   "description": "Shhh Printer – Schematic Placement — Aim at a ghost block in Shhh Builder to select and place the matching block from your hotbar.",
+   "topics": [
+    "block-placement",
+    "client-side",
+    "curseforge",
+    "fabric",
+    "minecraft",
+    "minecraft-mod",
+    "modmenu",
+    "schematic",
+    "schematic-printer",
+    "shhh-builder"
+   ],
+   "languages": [
+    "Java"
+   ],
+   "stars": 4,
+   "forks": 0,
+   "license": "MIT",
+   "archived": false,
+   "fork": false,
+   "activity": "2026-12-19T10:12:24Z",
+   "releases": [
+    {
+     "tag": "v1.0.0",
+     "date": "2026-11-22T17:04:52Z",
+     "assets": [
+      {
+       "file": "shhh-printer-1.0.0.jar",
+       "url": "https://github.com/rafayshhh/shhh-printer/releases/download/v1.0.0/shhh-printer-1.0.0.jar",
+       "downloads": 3,
+       "digest": "sha256:57606f726c1ce79f9067e7ed222b62d7967b7994c4a0d264f9e348d48032c306"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1466732463,
+   "name": "p-pointer",
+   "url": "https://github.com/rafayshhh/p-pointer",
+   "description": "An AI cursor for Photoshop. Tell it what you want and it sees your screen and uses Photoshop for you, powered by Gemini. Experimental and unofficial.",
+   "topics": [
+    "ai-agent",
+    "autonomous-agents",
+    "computer-use",
+    "desktop-automation",
+    "gemini-api",
+    "google-genai",
+    "gui-automation",
+    "multimodal-ai",
+    "photoshop",
+    "photoshop-automation",
+    "pyautogui",
+    "python",
+    "rpa",
+    "vision-language-models"
+   ],
+   "languages": [
+    "Python",
+    "JavaScript",
+    "HTML"
+   ],
+   "stars": 4,
+   "forks": 0,
+   "license": "NOASSERTION",
+   "archived": false,
+   "fork": false,
+   "activity": "2026-12-15T18:35:03Z",
+   "releases": []
+  },
+  {
+   "id": 1468800413,
+   "name": "customizable-player-health-indicator",
+   "url": "https://github.com/rafayshhh/customizable-player-health-indicator",
+   "description": "Shhh Player Health Indicators — See player health and absorption above or below name tags using the values the server shares.",
+   "topics": [
+    "absorption",
+    "client-side",
+    "curseforge",
+    "fabric",
+    "health-indicator",
+    "lifesteal",
+    "minecraft",
+    "minecraft-mod",
+    "modmenu",
+    "player-health"
+   ],
+   "languages": [
+    "Java"
+   ],
+   "stars": 3,
+   "forks": 0,
+   "license": "MIT",
+   "archived": false,
+   "fork": false,
+   "activity": "2026-12-19T10:10:08Z",
+   "releases": [
+    {
+     "tag": "v1.0.0+mc26.3",
+     "date": "2026-12-10T06:34:40Z",
+     "assets": [
+      {
+       "file": "customizable-player-health-indicator-1.0.0+mc26.3.jar",
+       "url": "https://github.com/rafayshhh/customizable-player-health-indicator/releases/download/v1.0.0%2Bmc26.3/customizable-player-health-indicator-1.0.0%2Bmc26.3.jar",
+       "downloads": 4,
+       "digest": "sha256:0611a2c9193ac65a3484193fdd56d8ddea081427ee35b45d5e347cb4196407e3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1469993533,
+   "name": "customizable-mobs-health-indicator",
+   "url": "https://github.com/rafayshhh/customizable-mobs-health-indicator",
+   "description": "Shhh Mob Health Bars — Show health above mobs and bosses, filter targets and display Classic Hearts in rows of up to ten.",
+   "topics": [
+    "bosses",
+    "client-side",
+    "curseforge",
+    "fabric",
+    "health-indicators",
+    "minecraft",
+    "minecraft-mod",
+    "mob-health",
+    "modmenu"
+   ],
+   "languages": [
+    "Java"
+   ],
+   "stars": 3,
+   "forks": 0,
+   "license": "MIT",
+   "archived": false,
+   "fork": false,
+   "activity": "2026-12-19T10:10:34Z",
+   "releases": [
+    {
+     "tag": "v1.0.1",
+     "date": "2026-12-10T09:16:58Z",
+     "assets": [
+      {
+       "file": "customizable-mobs-health-indicator-1.0.1.jar",
+       "url": "https://github.com/rafayshhh/customizable-mobs-health-indicator/releases/download/v1.0.1/customizable-mobs-health-indicator-1.0.1.jar",
+       "downloads": 7,
+       "digest": "sha256:2a3db8af6fa52a32acbdea8a4d79dc24c8cbb6ab46aebb1fb737ef0bbcc8be61"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1470105135,
+   "name": "kreate-typography-showcase",
+   "url": "https://github.com/rafayshhh/kreate-typography-showcase",
+   "description": "Official showcase for Kreate Typography — Premium Unicode typography engine, 105 styles, 22 creative toolkits, and universal watermark-free image exports for Android & Web.",
+   "topics": [
+    "android",
+    "ascii-art",
+    "creative-tools",
+    "dark-mode",
+    "emoticons",
+    "flutter",
+    "flutter-app",
+    "fonts",
+    "grapheneos",
+    "kaomoji",
+    "kreatekode",
+    "material-design",
+    "showcase",
+    "stickers",
+    "symbols",
+    "text-tools",
+    "typography",
+    "unicode",
+    "web",
+    "zalgo"
+   ],
+   "languages": [],
+   "stars": 3,
+   "forks": 0,
+   "license": "NOASSERTION",
+   "archived": false,
+   "fork": false,
+   "activity": "2026-12-15T18:34:17Z",
+   "releases": []
+  },
+  {
+   "id": 1476800167,
+   "name": "joe",
+   "url": "https://github.com/rafayshhh/joe",
+   "description": "AI Holographic Desktop Companion for Windows (PyQt6) - Multi-Model Voice Assistant, Digital Forensics, Metadata Tools, Real-Time Dictation, Screen Vision and Hinglish/Urdu/Hindi Support",
+   "topics": [
+    "ai-companion",
+    "desktop-assistant",
+    "digital-forensics",
+    "gemini",
+    "hinglish",
+    "hologram",
+    "mcp",
+    "pyqt6",
+    "python",
+    "speech-to-text",
+    "voice-assistant",
+    "windows"
+   ],
+   "languages": [
+    "Python",
+    "Batchfile",
+    "PowerShell"
+   ],
+   "stars": 2,
+   "forks": 0,
+   "license": null,
+   "archived": false,
+   "fork": false,
+   "activity": "2026-12-15T18:34:51Z",
+   "releases": []
+  },
+  {
+   "id": 1492051915,
+   "name": "minecraft-resource-packs",
+   "url": "https://github.com/rafayshhh/minecraft-resource-packs",
+   "description": "Bedwars resource packs for Minecraft Java 1.8.9 in 8×8, 16×16 and 32×32. Original pixel art, short swords, 16 wool colors and a charcoal PvP interface.",
+   "topics": [
+    "16x16",
+    "32x32",
+    "8x8",
+    "bedwars",
+    "minecraft",
+    "minecraft-1-8-9",
+    "minecraft-resource-pack",
+    "pixel-art",
+    "pvp",
+    "resource-pack",
+    "texture-pack"
+   ],
+   "languages": [
+    "Python",
+    "Java"
+   ],
+   "stars": 2,
+   "forks": 0,
+   "license": "NOASSERTION",
+   "archived": false,
+   "fork": false,
+   "activity": "2026-12-18T09:18:33Z",
+   "releases": [
+    {
+     "tag": "bedwars-1.8.9",
+     "date": "2026-12-13T02:04:41Z",
+     "assets": [
+      {
+       "file": "RafayShhh.16x16.Pack.1.8.9.Bedwars.sha256",
+       "url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.16x16.Pack.1.8.9.Bedwars.sha256",
+       "downloads": 4,
+       "digest": "sha256:5cc327c014240fb4a34fbddd05a30a1befa119844cac83ead68fb4589fc69688"
+      },
+      {
+       "file": "RafayShhh.16x16.Pack.1.8.9.Bedwars.zip",
+       "url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.16x16.Pack.1.8.9.Bedwars.zip",
+       "downloads": 4,
+       "digest": "sha256:a11c230bfa002d93ce59bea26b5026f9578eadacd4c2249b6be32806dc2ed19a"
+      },
+      {
+       "file": "RafayShhh.32x32.Pack.1.8.9.Bedwars.sha256",
+       "url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.32x32.Pack.1.8.9.Bedwars.sha256",
+       "downloads": 4,
+       "digest": "sha256:1f06f85143dac5cdcf2a6068bdb11e941d795232d9f6d698a0dedf88c3c7ef3c"
+      },
+      {
+       "file": "RafayShhh.32x32.Pack.1.8.9.Bedwars.zip",
+       "url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.32x32.Pack.1.8.9.Bedwars.zip",
+       "downloads": 4,
+       "digest": "sha256:f9fc55032e7da39f8d910ac77786399e101b1c6b9180a2c8c4f7641d6679e0a3"
+      },
+      {
+       "file": "RafayShhh.8x8.Pack.1.8.9.Bedwars.sha256",
+       "url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.8x8.Pack.1.8.9.Bedwars.sha256",
+       "downloads": 4,
+       "digest": "sha256:f39aea3b0962713dbab4b6835af25fedd40afe52b3dbe68206c4ee76ce799f76"
+      },
+      {
+       "file": "RafayShhh.8x8.Pack.1.8.9.Bedwars.zip",
+       "url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.8x8.Pack.1.8.9.Bedwars.zip",
+       "downloads": 4,
+       "digest": "sha256:ea774ebadbc6415c325cec8c03c8eca9f4fc0fa9b4cf5f4e0f7a71a6d1592418"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "game": "26.4",
+   "loader": "Fabric",
+   "java": "25",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc26.4",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.4/shhh-brightness-toggle-1.0.0%2Bmc26.4.jar"
+  },
+  {
+   "game": "26.4",
+   "loader": "NeoForge",
+   "java": "25",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc26.4-neoforge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.4-neoforge/shhh-brightness-toggle-1.0.0%2Bmc26.4-neoforge.jar"
+  },
+  {
+   "game": "26.3",
+   "loader": "Fabric",
+   "java": "25",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0/shhh-brightness-toggle-1.0.0%2Bmc26.3.jar"
+  },
+  {
+   "game": "26.3",
+   "loader": "NeoForge",
+   "java": "25",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc26.3-neoforge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.3-neoforge/shhh-brightness-toggle-1.0.0%2Bmc26.3-neoforge.jar"
+  },
+  {
+   "game": "26.2",
+   "loader": "Fabric",
+   "java": "25",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc26.2",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.2/shhh-brightness-toggle-1.0.0%2Bmc26.2.jar"
+  },
+  {
+   "game": "26.2",
+   "loader": "NeoForge",
+   "java": "25",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc26.2-neoforge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.2-neoforge/shhh-brightness-toggle-1.0.0%2Bmc26.2-neoforge.jar"
+  },
+  {
+   "game": "26.1.2",
+   "loader": "Fabric",
+   "java": "25",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc26.1.2",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.1.2/shhh-brightness-toggle-1.0.0%2Bmc26.1.2.jar"
+  },
+  {
+   "game": "26.1.2",
+   "loader": "NeoForge",
+   "java": "25",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc26.1.2-neoforge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.1.2-neoforge/shhh-brightness-toggle-1.0.0%2Bmc26.1.2-neoforge.jar"
+  },
+  {
+   "game": "26.1.1",
+   "loader": "Fabric",
+   "java": "25",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc26.1.1",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.1.1/shhh-brightness-toggle-1.0.0%2Bmc26.1.1.jar"
+  },
+  {
+   "game": "26.1",
+   "loader": "Fabric",
+   "java": "25",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc26.1",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc26.1/shhh-brightness-toggle-1.0.0%2Bmc26.1.jar"
+  },
+  {
+   "game": "1.21.11",
+   "loader": "Fabric",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.11",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.11/shhh-brightness-toggle-1.0.0%2Bmc1.21.11.jar"
+  },
+  {
+   "game": "1.21.11",
+   "loader": "NeoForge",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.11-neoforge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.11-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.21.11-neoforge.jar"
+  },
+  {
+   "game": "1.21.10",
+   "loader": "Fabric",
+   "java": "21",
+   "version": "1.0.1",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.1%2Bmc1.21.10",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.1%2Bmc1.21.10/shhh-brightness-toggle-1.0.1%2Bmc1.21.10.jar"
+  },
+  {
+   "game": "1.21.10",
+   "loader": "NeoForge",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.10-neoforge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.10-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.21.10-neoforge.jar"
+  },
+  {
+   "game": "1.21.9",
+   "loader": "Fabric",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.9",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.9/shhh-brightness-toggle-1.0.0%2Bmc1.21.9.jar"
+  },
+  {
+   "game": "1.21.8",
+   "loader": "Fabric",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.8",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.8/shhh-brightness-toggle-1.0.0%2Bmc1.21.8.jar"
+  },
+  {
+   "game": "1.21.8",
+   "loader": "NeoForge",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.8-neoforge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.8-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.21.8-neoforge.jar"
+  },
+  {
+   "game": "1.21.7",
+   "loader": "Fabric",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.7",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.7/shhh-brightness-toggle-1.0.0%2Bmc1.21.7.jar"
+  },
+  {
+   "game": "1.21.6",
+   "loader": "Fabric",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.6",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.6/shhh-brightness-toggle-1.0.0%2Bmc1.21.6.jar"
+  },
+  {
+   "game": "1.21.5",
+   "loader": "Fabric",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.5",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.5/shhh-brightness-toggle-1.0.0%2Bmc1.21.5.jar"
+  },
+  {
+   "game": "1.21.5",
+   "loader": "NeoForge",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.5-neoforge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.5-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.21.5-neoforge.jar"
+  },
+  {
+   "game": "1.21.4",
+   "loader": "Fabric",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.4",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.4/shhh-brightness-toggle-1.0.0%2Bmc1.21.4.jar"
+  },
+  {
+   "game": "1.21.4",
+   "loader": "NeoForge",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.4-neoforge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.4-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.21.4-neoforge.jar"
+  },
+  {
+   "game": "1.21.1",
+   "loader": "Fabric",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.1",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.1/shhh-brightness-toggle-1.0.0%2Bmc1.21.1.jar"
+  },
+  {
+   "game": "1.21.1",
+   "loader": "Forge",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.1-forge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.1-forge/shhh-brightness-toggle-1.0.0%2Bmc1.21.1-forge.jar"
+  },
+  {
+   "game": "1.21.1",
+   "loader": "NeoForge",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.1-neoforge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.1-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.21.1-neoforge.jar"
+  },
+  {
+   "game": "1.21",
+   "loader": "Fabric",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.21.0",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.21.0/shhh-brightness-toggle-1.0.0%2Bmc1.21.0.jar"
+  },
+  {
+   "game": "1.20.6",
+   "loader": "Fabric",
+   "java": "21",
+   "version": "1.0.1",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.1%2Bmc1.20.6",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.1%2Bmc1.20.6/shhh-brightness-toggle-1.0.1%2Bmc1.20.6.jar"
+  },
+  {
+   "game": "1.20.6",
+   "loader": "NeoForge",
+   "java": "21",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.20.6-neoforge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.6-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.20.6-neoforge.jar"
+  },
+  {
+   "game": "1.20.4",
+   "loader": "Fabric",
+   "java": "17",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.20.4",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.4/shhh-brightness-toggle-1.0.0%2Bmc1.20.4.jar"
+  },
+  {
+   "game": "1.20.4",
+   "loader": "Forge",
+   "java": "17",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.20.4-forge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.4-forge/shhh-brightness-toggle-1.0.0%2Bmc1.20.4-forge.jar"
+  },
+  {
+   "game": "1.20.4",
+   "loader": "NeoForge",
+   "java": "17",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.20.4-neoforge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.4-neoforge/shhh-brightness-toggle-1.0.0%2Bmc1.20.4-neoforge.jar"
+  },
+  {
+   "game": "1.20.2",
+   "loader": "Fabric",
+   "java": "17",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.20.2",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.2/shhh-brightness-toggle-1.0.0%2Bmc1.20.2.jar"
+  },
+  {
+   "game": "1.20.1",
+   "loader": "Fabric",
+   "java": "17",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.20.1",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.1/shhh-brightness-toggle-1.0.0%2Bmc1.20.1.jar"
+  },
+  {
+   "game": "1.20.1",
+   "loader": "Forge",
+   "java": "17",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.20.1-forge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.20.1-forge/shhh-brightness-toggle-1.0.0%2Bmc1.20.1-forge.jar"
+  },
+  {
+   "game": "1.19.4",
+   "loader": "Fabric",
+   "java": "17",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.19.4",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.19.4/shhh-brightness-toggle-1.0.0%2Bmc1.19.4.jar"
+  },
+  {
+   "game": "1.19.4",
+   "loader": "Forge",
+   "java": "17",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.19.4-forge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.19.4-forge/shhh-brightness-toggle-1.0.0%2Bmc1.19.4-forge.jar"
+  },
+  {
+   "game": "1.19.3",
+   "loader": "Fabric",
+   "java": "17",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.19.3",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.19.3/shhh-brightness-toggle-1.0.0%2Bmc1.19.3.jar"
+  },
+  {
+   "game": "1.19.2",
+   "loader": "Fabric",
+   "java": "17",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.19.2",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.19.2/shhh-brightness-toggle-1.0.0%2Bmc1.19.2.jar"
+  },
+  {
+   "game": "1.19.2",
+   "loader": "Forge",
+   "java": "17",
+   "version": "1.0.1",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.1%2Bmc1.19.2-forge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.1%2Bmc1.19.2-forge/shhh-brightness-toggle-1.0.1%2Bmc1.19.2-forge.jar"
+  },
+  {
+   "game": "1.18.2",
+   "loader": "Fabric",
+   "java": "17",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.18.2",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.18.2/shhh-brightness-toggle-1.0.0%2Bmc1.18.2.jar"
+  },
+  {
+   "game": "1.18.2",
+   "loader": "Forge",
+   "java": "17",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.18.2-forge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.18.2-forge/shhh-brightness-toggle-1.0.0%2Bmc1.18.2-forge.jar"
+  },
+  {
+   "game": "1.17.1",
+   "loader": "Fabric",
+   "java": "16",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.17.1",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.17.1/shhh-brightness-toggle-1.0.0%2Bmc1.17.1.jar"
+  },
+  {
+   "game": "1.16.5",
+   "loader": "Fabric",
+   "java": "8",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.16.5",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.16.5/shhh-brightness-toggle-1.0.0%2Bmc1.16.5.jar"
+  },
+  {
+   "game": "1.16.5",
+   "loader": "Forge",
+   "java": "8",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.16.5-forge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.16.5-forge/shhh-brightness-toggle-1.0.0%2Bmc1.16.5-forge.jar"
+  },
+  {
+   "game": "1.15.2",
+   "loader": "Fabric",
+   "java": "8",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.15.2",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.15.2/shhh-brightness-toggle-1.0.0%2Bmc1.15.2.jar"
+  },
+  {
+   "game": "1.14.4",
+   "loader": "Fabric",
+   "java": "8",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.14.4",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.14.4/shhh-brightness-toggle-1.0.0%2Bmc1.14.4.jar"
+  },
+  {
+   "game": "1.12.2",
+   "loader": "Forge",
+   "java": "8",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.12.2",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.12.2/shhh-brightness-toggle-1.0.0%2Bmc1.12.2.jar"
+  },
+  {
+   "game": "1.8.9",
+   "loader": "Forge",
+   "java": "8",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.8.9",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.8.9/shhh-brightness-toggle-1.0.0%2Bmc1.8.9.jar"
+  },
+  {
+   "game": "1.7.10",
+   "loader": "Forge",
+   "java": "8",
+   "version": "1.0.0",
+   "page": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/tag/v1.0.0%2Bmc1.7.10-forge",
+   "jar": "https://github.com/rafayshhh/shhh-brightness-toggle/releases/download/v1.0.0%2Bmc1.7.10-forge/shhh-brightness-toggle-1.0.0%2Bmc1.7.10-forge.jar"
+  }
+ ]
+}
