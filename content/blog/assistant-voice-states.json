@@ -1,0 +1,53 @@
+{
+  "slug": "assistant-voice-states",
+  "title": "How to tell when a desktop voice assistant is listening",
+  "summary": "Use a persistent word for the current state. A moving waveform can show activity, but it cannot reliably tell a visitor whether the assistant is taking input or playing a reply.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Desktop",
+  "product": "joe",
+  "diagram": [
+    "Idle",
+    "Listening",
+    "Speaking"
+  ],
+  "alt": "Idle → Listening → Speaking",
+  "table": [
+    [
+      "State",
+      "Visible cue",
+      "Way out"
+    ],
+    [
+      "Idle",
+      "Start a conversation",
+      "Leave idle"
+    ],
+    [
+      "Listening",
+      "Input in progress",
+      "Cancel"
+    ],
+    [
+      "Speaking",
+      "Reply in progress",
+      "Interrupt"
+    ]
+  ],
+  "headings": [
+    "Follow a short exchange",
+    "Interrupt in the middle",
+    "Test with motion reduced"
+  ],
+  "body": [
+    "Start the scripted Joe example. At Listening the example supplies “Open my notes”. The next state asks which folder. No audio is recorded. The text makes the turn change visible even when sound and animation are unavailable.",
+    "Try Cancel while the example is speaking. The label should return to Idle immediately. Repeat during Listening. In a real voice interface, the corresponding implementation would also need to stop capture or playback and discard late responses from the interrupted turn.",
+    "Hide the waveform in a design review and check whether someone can still explain the state. Keep controls in stable positions and expose meaningful changes through a status region. Avoid announcing every audio level change, which can bury the actual response."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/joe",
+    "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html"
+  ]
+}
