@@ -1,0 +1,58 @@
+{
+  "slug": "chess-yearly-recap",
+  "title": "How to count games in a yearly chess recap without duplicates",
+  "summary": "Deduplicate by platform and game ID before assigning a local day. Otherwise a second export can add a win and a UTC midnight can shift a game into the wrong year.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Chess",
+  "product": "64trace",
+  "diagram": [
+    "4 rows",
+    "3 unique",
+    "2 in year"
+  ],
+  "alt": "4 rows → 3 unique → 2 in year",
+  "table": [
+    [
+      "ID",
+      "UTC start",
+      "Karachi day"
+    ],
+    [
+      "A",
+      "Dec 31 2025 20:30",
+      "Jan 1 2026"
+    ],
+    [
+      "A again",
+      "Dec 31 2025 20:30",
+      "Jan 1 2026"
+    ],
+    [
+      "B",
+      "Jan 1 2026 21:15",
+      "Jan 2 2026"
+    ],
+    [
+      "C",
+      "Dec 31 2026 20:10",
+      "Jan 1 2027"
+    ]
+  ],
+  "headings": [
+    "Pick a calendar rule",
+    "Count sessions honestly",
+    "Measure the streak"
+  ],
+  "body": [
+    "Use the start instant throughout this fictional sample. Convert from UTC to Asia/Karachi, five hours ahead on these dates. The first game begins at 01:30 on January 1 locally. The last starts after the local year has ended. Filtering on the UTC year first would lose A and incorrectly retain C.",
+    "Remove the duplicate A and keep A and B for local 2026. If A is a rapid win and B a blitz loss, the combined result is one win in two games. The rapid sample consists of a single game. Show the denominator next to each percentage.",
+    "Collapse the local dates into a set, sort and count consecutive calendar days. January 1 and 2 give a two-day streak, even if several games share one of those days. Flag records lacking a reliable instant instead of silently assigning midnight."
+  ],
+  "related": [],
+  "evidence": [
+    "https://www.saremba.de/chessgml/standards/pgn/pgn-complete.htm",
+    "https://www.iana.org/time-zones"
+  ]
+}
