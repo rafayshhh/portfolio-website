@@ -1,71 +1,65 @@
 "use client";
-
-import React, { createContext, useContext, useEffect, useState } from "react";
-
-type Theme = "dark" | "light";
-
-interface ThemeContextType {
-  theme: Theme;
-  toggleTheme: () => void;
-  setTheme: (theme: Theme) => void;
+import { createContext, useContext, useEffect, useState } from "react";
+type Mode = "system" | "dark" | "light";
+const key = "rafayshhh-theme";
+function apply(mode: Mode) {
+  const dark =
+    mode === "dark" ||
+    (mode === "system" && matchMedia("(prefers-color-scheme:dark)").matches);
+  const root = document.documentElement;
+  root.classList.toggle("dark", dark);
+  root.style.colorScheme = dark ? "dark" : "light";
+  document
+    .querySelector("meta[name=theme-color]")
+    ?.setAttribute("content", dark ? "#090909" : "#f7f6f3");
+  return dark ? "dark" : "light";
 }
-
-const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
-
+const Context = createContext({
+  theme: "dark",
+  mode: "system" as Mode,
+  setTheme: (_mode: Mode) => {
+    void _mode;
+  },
+  toggleTheme: () => {},
+});
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [theme, setThemeState] = useState<Theme>("dark");
-
-  useEffect(() => {
+  const [mode, set] = useState<Mode>("system");
+  const [theme, resolve] = useState("dark");
+  function setTheme(next: Mode) {
+    set(next);
+    resolve(apply(next));
     try {
-      const stored = localStorage.getItem("rafayshhh-theme") as Theme | null;
-      if (stored === "light" || stored === "dark") {
-        setThemeState(stored);
-        applyTheme(stored);
-      } else {
-        applyTheme("dark");
-      }
-    } catch {
-      applyTheme("dark");
-    }
-  }, []);
-
-  const applyTheme = (t: Theme) => {
-    const root = document.documentElement;
-    if (t === "dark") {
-      root.classList.add("dark");
-      root.classList.remove("light");
-      root.style.colorScheme = "dark";
-    } else {
-      root.classList.remove("dark");
-      root.classList.add("light");
-      root.style.colorScheme = "light";
-    }
-  };
-
-  const setTheme = (newTheme: Theme) => {
-    setThemeState(newTheme);
-    applyTheme(newTheme);
-    try {
-      localStorage.setItem("rafayshhh-theme", newTheme);
+      localStorage.setItem(key, next);
     } catch {}
-  };
-
-  const toggleTheme = () => {
-    const nextTheme: Theme = theme === "dark" ? "light" : "dark";
-    setTheme(nextTheme);
-  };
-
+  }
+  useEffect(() => {
+    let initial: Mode = "system";
+    try {
+      const m = localStorage.getItem(key);
+      if (m === "dark" || m === "light") initial = m;
+    } catch {}
+    set(initial);
+    resolve(apply(initial));
+  }, []);
+  useEffect(() => {
+    const media = matchMedia("(prefers-color-scheme:dark)");
+    const update = () => resolve(apply(mode));
+    media.addEventListener("change", update);
+    return () => media.removeEventListener("change", update);
+  }, [mode]);
   return (
-    <ThemeContext.Provider value={{ theme, toggleTheme, setTheme }}>
+    <Context.Provider
+      value={{
+        mode,
+        theme,
+        setTheme,
+        toggleTheme: () => setTheme(theme === "dark" ? "light" : "dark"),
+      }}
+    >
       {children}
-    </ThemeContext.Provider>
+    </Context.Provider>
   );
 }
-
 export function useTheme() {
-  const context = useContext(ThemeContext);
-  if (!context) {
-    throw new Error("useTheme must be used within a ThemeProvider");
-  }
-  return context;
+  return useContext(Context);
 }
