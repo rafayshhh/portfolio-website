@@ -1,0 +1,58 @@
+{
+  "slug": "emoji-character-count",
+  "title": "Why one emoji can count as five characters",
+  "summary": "The joined emoji 👩‍💻 is one grapheme cluster, three Unicode code points and five UTF-16 code units. All three counts answer different questions.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Typography",
+  "product": "kreate-typography",
+  "diagram": [
+    "1 cluster",
+    "3 points",
+    "5 units"
+  ],
+  "alt": "1 cluster → 3 points → 5 units",
+  "table": [
+    [
+      "Input",
+      "Clusters",
+      "Points",
+      "UTF-16"
+    ],
+    [
+      "A",
+      "1",
+      "1",
+      "1"
+    ],
+    [
+      "💻",
+      "1",
+      "1",
+      "2"
+    ],
+    [
+      "👩‍💻",
+      "1",
+      "3",
+      "5"
+    ]
+  ],
+  "headings": [
+    "Find the invisible join",
+    "Compare counters locally",
+    "Avoid broken endings"
+  ],
+  "body": [
+    "The sequence contains woman U+1F469, a zero width joiner U+200D and laptop U+1F4BB. Each pictograph takes two UTF-16 units. The joiner takes one. A renderer can combine the sequence into one visible symbol.",
+    "Paste the emoji alone in the Typography example. JavaScript string length reports five. Iterating the string by code point reports three. Intl.Segmenter with grapheme boundaries gives one cluster on implementations supporting this sequence. Add A and each counter increases by one.",
+    "If you cut after the first three UTF-16 units, the text ends with a joiner. When designing a preview, segment into whole graphemes first. Apply the destination’s actual storage limit separately. A platform may use another counting rule entirely."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/kreate-typography-showcase",
+    "https://www.unicode.org/reports/tr29/",
+    "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter"
+  ]
+}
