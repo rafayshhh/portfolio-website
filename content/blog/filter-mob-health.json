@@ -1,0 +1,52 @@
+{
+  "slug": "filter-mob-health",
+  "title": "How to keep hostile health visible in a crowded farm",
+  "summary": "Start with hostile mobs only. Test the full-health filter separately so you can tell why a particular creature disappeared.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-mob-health-indicators",
+  "diagram": [
+    "All mobs",
+    "Hostile only",
+    "Damaged only"
+  ],
+  "alt": "All mobs → Hostile only → Damaged only",
+  "table": [
+    [
+      "Example",
+      "Hostile only",
+      "Also hide full"
+    ],
+    [
+      "Cow 6 of 10",
+      "Hidden",
+      "Hidden"
+    ],
+    [
+      "Creeper 20 of 20",
+      "Visible",
+      "Hidden"
+    ],
+    [
+      "Zombie 12 of 20",
+      "Visible",
+      "Visible"
+    ]
+  ],
+  "headings": [
+    "Build a small comparison",
+    "Narrow one condition at a time",
+    "Inspect exceptions"
+  ],
+  "body": [
+    "The table is a sample population. First press F12 to confirm that overlays are enabled, then open settings with 0. Start with broad categories and full-health entities visible. Compare a nearby animal and a hostile mob from a safe position.",
+    "Exclude passive animals. The injured cow disappears despite missing health. Now hide full-health mobs. The healthy creeper disappears too. If the goal is an early warning for every hostile, leave that second filter off.",
+    "Review name-based filters if a named creature behaves differently. For an unusually large health pool try RPG / Hearts instead of Classic Hearts. Version 1.0.1 wraps the classic layout after ten hearts per row, so a large mob can fill much of a small screen."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/customizable-mobs-health-indicator"
+  ]
+}
