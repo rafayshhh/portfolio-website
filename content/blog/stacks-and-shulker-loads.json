@@ -1,0 +1,57 @@
+{
+  "slug": "stacks-and-shulker-loads",
+  "title": "How many stacks and boxes will a material list fill?",
+  "summary": "For one material that stacks to 64, a 27-slot empty shulker holds 1,728 items. One extra block needs another slot even though the new stack is almost empty.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-builder",
+  "diagram": [
+    "1,729 blocks",
+    "28 slots",
+    "2 boxes"
+  ],
+  "alt": "1,729 blocks → 28 slots → 2 boxes",
+  "table": [
+    [
+      "Blocks",
+      "Occupied slots",
+      "Boxes"
+    ],
+    [
+      "64",
+      "1",
+      "1"
+    ],
+    [
+      "65",
+      "2",
+      "1"
+    ],
+    [
+      "1728",
+      "27",
+      "1"
+    ],
+    [
+      "1729",
+      "28",
+      "2"
+    ]
+  ],
+  "headings": [
+    "Start with the remaining quantity",
+    "Pack mixed materials separately",
+    "Decide what to carry loose"
+  ],
+  "body": [
+    "Read K and subtract what is already available from the target. Clamp a negative answer to zero. If you need 1,800 planks and already have 71, the shopping trip covers 1,729. Divide by 64 and round up for 28 slots. Divide those slots by 27 and round up again.",
+    "Thirty oak planks and thirty birch planks take two slots even though their combined count is below 64. Round each material up to whole slots before summing. For a stack limit of 16, use 16 in the first division. The box still has 27 slots.",
+    "With 1,729 identical blocks and one free inventory slot, carry the last block loose and take one full box. If every item must travel inside a box, take two. The arithmetic assumes empty boxes and no reserved slots."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/shhh-builder"
+  ]
+}
