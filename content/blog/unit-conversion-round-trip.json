@@ -1,0 +1,53 @@
+{
+  "slug": "unit-conversion-round-trip",
+  "title": "How to catch a unit error by converting back",
+  "summary": "Convert 2.4 metres to centimetres, then reverse the direction using the unrounded result. You should recover 2.4 metres. Add a size check to catch a consistently wrong unit choice.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Math",
+  "product": "calculator-150-tools",
+  "diagram": [
+    "2.4 m",
+    "240 cm",
+    "2.4 m"
+  ],
+  "alt": "2.4 m → 240 cm → 2.4 m",
+  "table": [
+    [
+      "Conversion",
+      "Factor",
+      "Output"
+    ],
+    [
+      "m to cm",
+      "× 100",
+      "240 cm"
+    ],
+    [
+      "cm to m",
+      "÷ 100",
+      "2.4 m"
+    ],
+    [
+      "m² to cm²",
+      "× 10,000",
+      "24,000 cm²"
+    ]
+  ],
+  "headings": [
+    "Set the direction",
+    "Reverse without rounding",
+    "Know what the check misses"
+  ],
+  "body": [
+    "In the unit converter choose length and read both labels before entering 2.4. A centimetre is smaller than a metre, so the number should grow. If you get 0.024, inspect the direction.",
+    "Swap source and destination and use 240 as the input. A small discrepancy after copying a shortened decimal can be a rounding effect. Repeat with the full displayed precision before assuming an error.",
+    "If you accidentally chose area, the conversion could still round-trip perfectly. A square metre contains a hundred rows of a hundred square centimetres. That gives a factor of 10,000. Read the exponent in the original question and confirm the physical quantity independently."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/kreatecalc",
+    "https://www.nist.gov/pml/owm/si-units-length"
+  ]
+}
