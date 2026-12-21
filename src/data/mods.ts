@@ -53,7 +53,6 @@ export const MINECRAFT_MODS: MinecraftCreation[] = [
     curseForgeUrl: "https://www.curseforge.com/minecraft/mc-mods/shhh-brightness-toggle",
     githubUrl: "https://github.com/rafayshhh/shhh-brightness-toggle",
     releaseUrl: "https://github.com/rafayshhh/shhh-brightness-toggle/releases",
-    downloadCount: "10,000+",
     featured: true,
     type: "mod",
     icon: "/images/minecraft/mods/shhh-brightness-toggle/icon.png",
