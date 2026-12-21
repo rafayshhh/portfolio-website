@@ -1,0 +1,56 @@
+{
+  "slug": "measure-pack-fps",
+  "title": "How to compare resource pack FPS on a low-end laptop",
+  "summary": "Repeat a fixed route after warm-up and keep every graphics setting constant. A single high number while looking at the sky tells you little about a crowded bridge.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Bedwars",
+  "product": "resource-packs",
+  "diagram": [
+    "Warm up",
+    "Repeat route",
+    "Median FPS"
+  ],
+  "alt": "Warm up → Repeat route → Median FPS",
+  "table": [
+    [
+      "Run order",
+      "First",
+      "Second",
+      "Third"
+    ],
+    [
+      "Round 1",
+      "8×",
+      "16×",
+      "32×"
+    ],
+    [
+      "Round 2",
+      "16×",
+      "32×",
+      "8×"
+    ],
+    [
+      "Round 3",
+      "32×",
+      "8×",
+      "16×"
+    ]
+  ],
+  "headings": [
+    "Build a route you can repeat",
+    "Make a results sheet",
+    "Read the spread"
+  ],
+  "body": [
+    "Use an offline 1.8.9 world. Mark a starting block facing a bridge, a turning point and an inventory stop. Record the resolution, render distance, FPS cap, VSync and power mode. Warm the same chunks after each resource reload.",
+    "For each run write down edition, round, FPS at the start, midpoint and turn, plus any visible pauses. Rotate the order as shown to reduce the advantage of running first on a cooler laptop. Avoid changing recording software midway.",
+    "For illustrative readings of 41, 62 and 45 at one marker, sort them to 41, 45, 62. The median is 45 and the range spans 21 FPS. A two-frame difference between editions would deserve more runs at that variability. These numbers illustrate the calculation only."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/minecraft-resource-packs"
+  ]
+}
