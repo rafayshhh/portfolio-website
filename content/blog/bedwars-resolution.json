@@ -1,0 +1,52 @@
+{
+  "slug": "bedwars-resolution",
+  "title": "Which Bedwars resolution fits your 1.8.9 setup?",
+  "summary": "Start at 16×16 for familiar proportions. Compare the same bridge and sword at 8×8 and 32×32 before deciding whether stronger outlines or finer shading help you more.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Bedwars",
+  "product": "resource-packs",
+  "diagram": [
+    "8×8 shapes",
+    "16×16 scale",
+    "32×32 detail"
+  ],
+  "alt": "8×8 shapes → 16×16 scale → 32×32 detail",
+  "table": [
+    [
+      "Edition",
+      "Pixels per square texture",
+      "Look at"
+    ],
+    [
+      "8×8",
+      "64",
+      "Outer silhouette"
+    ],
+    [
+      "16×16",
+      "256",
+      "Familiar edges"
+    ],
+    [
+      "32×32",
+      "1024",
+      "Interior shading"
+    ]
+  ],
+  "headings": [
+    "Hold the frame still",
+    "Check the item in hand",
+    "Install just the winner"
+  ],
+  "body": [
+    "Open the matched bridge comparison on the pack page. Each panel uses the same viewpoint. Look first at the far end of the wool path, then at the nearest boundary. Pick the edition where you can tell which face you would place against.",
+    "Switch to the weapons comparison. Look along the blade edge and the grip, then inspect the inventory at the GUI scale you actually use. More source pixels add room for detail, but a small on-screen slot can lose it again.",
+    "Select the resolution and verify the filename before downloading. Enable one edition at a time in Resource Packs. These panels compare appearance. A claim about frame rate would require matched runs on the same device."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/minecraft-resource-packs"
+  ]
+}
