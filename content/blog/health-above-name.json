@@ -1,0 +1,48 @@
+{
+  "slug": "health-above-name",
+  "title": "How to move hearts above or below a Minecraft name tag",
+  "summary": "Press 0 to change the display position in Shhh Player Health Indicators. If the menu controls creatures instead, check the shared shortcut before changing any layout settings.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-player-health-indicators",
+  "diagram": [
+    "0 opens",
+    "Position",
+    "F12 toggles"
+  ],
+  "alt": "0 opens → Position → F12 toggles",
+  "table": [
+    [
+      "View",
+      "Inspect"
+    ],
+    [
+      "Above",
+      "Space over the name"
+    ],
+    [
+      "Below",
+      "Overlap with the player"
+    ],
+    [
+      "Lifesteal",
+      "Hearts and numeric HP"
+    ]
+  ],
+  "headings": [
+    "Find a repeatable view",
+    "Check the toggle separately",
+    "Choose for the busiest scene"
+  ],
+  "body": [
+    "In a world where overlays are permitted, use third-person self display or ask another player to stand still. Face a plain wall and keep the camera at a fixed distance. Select Above, then Below. Look for a row that stays clear of the name and any server text.",
+    "Close the settings menu and press F12 twice. Only the overlay should disappear and return. If a creature’s health disappears too, open Options → Controls → Key Binds and search for health. Both overlay mods share 0 and F12 on Fabric 26.3.",
+    "Try the preferred setting with two nearby players. A compact Lifesteal readout may be easier to attribute when several rows overlap. Changing position affects presentation only. Missing server values need a different check."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/customizable-player-health-indicator"
+  ]
+}
