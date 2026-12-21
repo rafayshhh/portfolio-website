@@ -1,0 +1,52 @@
+{
+  "slug": "review-desktop-action",
+  "title": "What to check before approving a desktop click",
+  "summary": "Confirm the target window, the proposed change and what success should look like. A cursor position is a weak description when windows can move.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Desktop",
+  "product": "p-pointer-agent",
+  "diagram": [
+    "Target",
+    "Review",
+    "Confirm"
+  ],
+  "alt": "Target → Review → Confirm",
+  "table": [
+    [
+      "Checkpoint",
+      "Example"
+    ],
+    [
+      "Target",
+      "Untitled test document"
+    ],
+    [
+      "Change",
+      "Insert a blank layer"
+    ],
+    [
+      "Expected result",
+      "One additional empty layer"
+    ],
+    [
+      "Stop condition",
+      "Another document becomes active"
+    ]
+  ],
+  "headings": [
+    "Use a harmless rehearsal",
+    "Understand the real preview",
+    "Verify after the click"
+  ],
+  "body": [
+    "In the local simulation, advance to the proposed blank layer. Pause before confirming. The action makes sense only while the intended document is active. Cancel once to verify you can abandon it without a change. This web example never reads your desktop.",
+    "P-Pointer’s dry run disables physical input, but observations can still reach the selected provider. Start with a blank document and remove unrelated sensitive content from view. Inspect the screenshot preview and provider settings before connecting a live task.",
+    "Count layers before and after. If a different window takes focus, stop and request a fresh observation. The desktop controls include Stop / Take over and an Escape shortcut. A successful click event alone cannot tell you whether the intended document changed."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/p-pointer"
+  ]
+}
