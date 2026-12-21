@@ -1,0 +1,49 @@
+{
+  "slug": "install-mod-without-source-zip",
+  "title": "Which GitHub asset goes in the Minecraft mods folder?",
+  "summary": "Open the matching release and expand Assets. The installable Fullbright file ends in .jar. A source archive can contain a perfectly healthy project and still do nothing when you launch Minecraft.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-brightness-toggle",
+  "diagram": [
+    "Release",
+    "Assets",
+    "Mod JAR"
+  ],
+  "alt": "Release → Assets → Mod JAR",
+  "table": [
+    [
+      "Asset",
+      "Purpose"
+    ],
+    [
+      "Fullbright .jar",
+      "Client mod"
+    ],
+    [
+      "Source code .zip",
+      "Project files"
+    ],
+    [
+      "Source code .tar.gz",
+      "Same source in another archive"
+    ]
+  ],
+  "headings": [
+    "Start at a specific release",
+    "Follow the game directory",
+    "Verify the launch"
+  ],
+  "body": [
+    "For Fabric 1.20.6 the release matrix points to 1.0.1. Open that row and look for the compiled mod. Enable filename extensions if your file manager hides them. Renaming a ZIP to end in .jar only changes its label.",
+    "Imagine two installations called Survival and Tests. If Survival uses a custom directory, open Survival/mods and put the JAR there with the corresponding Fabric API. Remove the superseded Fullbright copy from that folder while the game is closed. Leave Tests alone so you can compare the setups.",
+    "Start Survival and inspect the brightness bindings inside Controls. A loader message naming a missing dependency calls for checking that dependency against the game version. Downloading the source archive again cannot satisfy it."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/shhh-brightness-toggle",
+    "https://docs.fabricmc.net/players/installing-mods"
+  ]
+}
