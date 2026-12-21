@@ -1,0 +1,52 @@
+{
+  "slug": "rotate-mirror-doorway",
+  "title": "How to keep a schematic doorway on its marker after rotation",
+  "summary": "Mark the threshold before pressing R or Z. After the transformation, measure where the door landed and move the entire preview by the difference.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-builder",
+  "diagram": [
+    "Mark door",
+    "Rotate",
+    "Translate"
+  ],
+  "alt": "Mark door → Rotate → Translate",
+  "table": [
+    [
+      "Coordinate",
+      "East",
+      "South"
+    ],
+    [
+      "Target",
+      "10",
+      "20"
+    ],
+    [
+      "After rotation",
+      "12",
+      "19"
+    ],
+    [
+      "Correction",
+      "−2",
+      "+1"
+    ]
+  ],
+  "headings": [
+    "Work in two horizontal axes",
+    "Check handedness",
+    "Make the correction"
+  ],
+  "body": [
+    "Call east positive on the first axis and south positive on the second. A doorway that lands at 12,19 needs to move two blocks west and one south to return to 10,20. Subtract the new position from the target separately for each axis.",
+    "Place a second marker at the window on the left as seen from outside. A rotation turns both the front wall and the window. A mirror can put the window on the other side. Walk around to face the entrance again before judging left and right.",
+    "Use Builder’s arrows while watching a fixed ground mark to establish which way the preview moves. Adjust one axis at a time. Recheck the threshold after mirroring. This technique works even if the file’s pivot is far from the door."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/shhh-builder"
+  ]
+}
