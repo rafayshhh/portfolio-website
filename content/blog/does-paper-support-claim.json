@@ -1,0 +1,49 @@
+{
+  "slug": "does-paper-support-claim",
+  "title": "Does this paper support the sentence I wrote?",
+  "summary": "Split a broad claim into the architecture, task and result. The Transformer paper describes an attention-based architecture. That alone cannot establish that it wins on every language task.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Research",
+  "product": "blogforge-studio",
+  "diagram": [
+    "Claim",
+    "Abstract",
+    "Scope"
+  ],
+  "alt": "Claim → Abstract → Scope",
+  "table": [
+    [
+      "Draft claim",
+      "Evidence check"
+    ],
+    [
+      "No recurrence in this architecture",
+      "Supported by abstract"
+    ],
+    [
+      "28.4 BLEU on WMT 2014 English–German",
+      "Reported by the authors"
+    ],
+    [
+      "Always better on every task",
+      "Too broad"
+    ]
+  ],
+  "headings": [
+    "Choose one testable sentence",
+    "Bind a number to its setting",
+    "Save the narrower claim"
+  ],
+  "body": [
+    "Start with “Attention always beats recurrent networks.” Open Attention Is All You Need by Vaswani and colleagues. The abstract describes removing recurrence and convolutions from the proposed architecture. That is a design statement. It does not compare every architecture on every task.",
+    "The authors report 28.4 BLEU on WMT 2014 English-to-German translation. Keep the metric, direction and benchmark together. A different language pair or evaluation method would change the meaning of the comparison.",
+    "In a research workspace keep the identifier, a short paraphrase and a note about the boundary of the evidence. A defensible sentence is “Vaswani and colleagues reported 28.4 BLEU for their Transformer on WMT 2014 English-to-German translation.” Check the paper’s methods before comparing that result with another system."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/bforge",
+    "https://arxiv.org/abs/1706.03762"
+  ]
+}
