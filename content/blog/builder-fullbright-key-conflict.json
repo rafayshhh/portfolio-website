@@ -1,0 +1,53 @@
+{
+  "slug": "builder-fullbright-key-conflict",
+  "title": "Why B toggles both my schematic and my cave light",
+  "summary": "Move all three shared shortcuts for one mod. Moving B alone fixes the outline but leaves the preview drifting when you change brightness.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Minecraft",
+  "product": "shhh-brightness-toggle",
+  "diagram": [
+    "B",
+    "↑ and ↓",
+    "Rebind three"
+  ],
+  "alt": "B → ↑ and ↓ → Rebind three",
+  "table": [
+    [
+      "Key",
+      "Fullbright",
+      "Builder"
+    ],
+    [
+      "B",
+      "Toggle light",
+      "Bounding box"
+    ],
+    [
+      "↑",
+      "Increase level",
+      "Move preview"
+    ],
+    [
+      "↓",
+      "Decrease level",
+      "Move preview"
+    ]
+  ],
+  "headings": [
+    "Make the collision visible",
+    "Keep one familiar layout",
+    "Retest without rebuilding"
+  ],
+  "body": [
+    "Load a small preview beside a fixed marker in a dim area. Close chat. Press B once and watch the box edge as well as the light. Then press the up arrow once. If the marker no longer lines up with the ghost, the arrow needs attention too.",
+    "In Options → Controls → Key Binds, leave Builder’s navigation cluster intact and search for brightness. Assign three unused keys to toggle, increase and decrease. Check for conflicts with the rest of your mod list before closing the menu.",
+    "Line the preview up again. Toggle the new light key and make sure the box stays visible. Step the level down and up, then use the original arrows to move out and back. This separates a key collision from a preview that vanished because of its layer setting."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/shhh-brightness-toggle",
+    "https://github.com/rafayshhh/shhh-builder"
+  ]
+}
