@@ -1,0 +1,53 @@
+{
+  "slug": "github-repository-rename",
+  "title": "How to keep a portfolio link stable after a GitHub rename",
+  "summary": "Use a permanent portfolio slug for readers and a numeric repository ID to refresh the destination. A name change should update one link without moving the case study.",
+  "author": "Muhammad Abdul Rafay",
+  "date": "2026-12-21",
+  "draft": false,
+  "category": "Engineering",
+  "product": "portfolio-website",
+  "diagram": [
+    "ID 42",
+    "New name",
+    "Same route"
+  ],
+  "alt": "ID 42 → New name → Same route",
+  "table": [
+    [
+      "Field",
+      "Before",
+      "After"
+    ],
+    [
+      "Repository ID",
+      "42",
+      "42"
+    ],
+    [
+      "Repository name",
+      "camp-tools",
+      "trail-tools"
+    ],
+    [
+      "Portfolio route",
+      "/work/camp",
+      "/work/camp"
+    ]
+  ],
+  "headings": [
+    "Separate identity from presentation",
+    "Check a different failure",
+    "Rehearse an outage"
+  ],
+  "body": [
+    "In this fixture a repository changes from camp-tools to trail-tools. A join on the old name would lose the match. In the portfolio, the public snapshot stores the numeric ID and current URL, while the editorial entry owns the path and copy. The lookup can find the new URL through the unchanged ID.",
+    "Suppose a second repository reuses camp-tools with ID 99. It must never inherit the earlier case study simply because the spelling matches. Remove ID 42 from a successful public inventory and confirm the old source link disappears. Keep only independently approved editorial content.",
+    "Run a refresh with a failing first page. The writer should leave the previous file intact because a failed response cannot establish deletion. Compare that with a complete, successful response containing fewer records. Review visibility changes separately from transient network faults."
+  ],
+  "related": [],
+  "evidence": [
+    "https://github.com/rafayshhh/portfolio-website",
+    "https://docs.github.com/en/repositories/creating-and-managing-repositories/renaming-a-repository"
+  ]
+}
